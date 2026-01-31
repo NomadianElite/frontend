@@ -1,0 +1,112 @@
+{
+    "nav": {
+        "strategies": "Strategi",
+        "philosophy": "Filosofi",
+        "about": "Tentang",
+        "login": "Masuk",
+        "getStarted": "Mulai Sekarang"
+    },
+    "hero": {
+        "title": "Investasi Kamar Hotel Premium di Arab Saudi",
+        "emailPlaceholder": "Masukkan email untuk waitlist...",
+        "joinWaitlist": "Gabung Waitlist",
+        "joinedMessage": "Anda sudah terdaftar! Kami akan segera menghubungi Anda.",
+        "yield": "Rata-rata Yield Tahunan",
+        "managed": "Hotel Dikelola"
+    },
+    "services": {
+        "title": "Layanan setara hospitalitas kelas atas, disesuaikan untuk investor",
+        "items": [
+            {
+                "title": "Model Bagi Hasil",
+                "desc": "Dapatkan penghasilan pasif dari setiap pemesanan yang dilakukan di kamar hotel yang Anda investasikan."
+            },
+            {
+                "title": "Sesuai Syariah",
+                "desc": "Semua struktur investasi dan operasi hotel kami mematuhi prinsip-prinsip keuangan Islam."
+            },
+            {
+                "title": "Manajemen Bebas Repot",
+                "desc": "Mitra kami menangani pemeliharaan, pemesanan, dan layanan tamu. Anda hanya memantau imbal hasil Anda."
+            },
+            {
+                "title": "Lokasi Strategis",
+                "desc": "Berfokus pada area dengan permintaan tinggi di Makkah dan Madinah untuk okupansi maksimal."
+            }
+        ]
+    },
+    "awards": {
+        "title": "Manajemen pemenang penghargaan,\ndibangun untuk menumbuhkan kekayaan",
+        "subtitle": "Diakui karena keunggulan dalam manajemen aset perhotelan.",
+        "cta": "Lihat properti kami"
+    },
+    "fees": {
+        "title": "Struktur transparan yang selaras dengan kesuksesan Anda",
+        "nomadian": {
+            "title": "NOMADIAN",
+            "features": [
+                "Biaya Manajemen (Berbasis Kinerja)",
+                "Transparansi Kepemilikan Penuh",
+                "Dividen Triwulanan"
+            ],
+            "cta": "Mulai Sekarang"
+        },
+        "traditional": {
+            "title": "PROPERTI TRADISIONAL",
+            "features": [
+                "Kebutuhan Modal Tinggi",
+                "Proses Hukum yang Rumit",
+                "Masalah Pemeliharaan"
+            ],
+            "standard": "Standar Industri"
+        }
+    },
+    "caseStudy": {
+        "title": "Kami membantu investor mendiversifikasi portofolio mereka ke aset riil dengan imbal hasil tinggi",
+        "label": "STUDI KASUS",
+        "challenge": {
+            "title": "Tantangan",
+            "desc": "Mencari investasi properti yang andal dan sesuai Syariah yang dapat diakses oleh non-residen."
+        },
+        "solution": {
+            "title": "Solusi",
+            "desc": "Kepemilikan fraksional sewa kamar hotel di situs ziarah dengan lalu lintas tinggi."
+        },
+        "outcome": {
+            "title": "Hasil",
+            "desc": "Hasil sewa yang konsisten dan apresiasi aset tanpa biaya manajemen tambahan."
+        }
+    },
+    "team": {
+        "experts": "Para ahli dari Perhotelan & Web3 untuk\nmengelola aset Anda",
+        "app": "Aplikasi kami yang sederhana\nmemudahkan Anda memantau dividen di mana saja"
+    },
+    "philosophy": {
+        "title": "Pemikiran Kami",
+        "faith": {
+            "title": "Berbasis Iman",
+            "desc": "Investasi yang selaras dengan nilai-nilai dan standar etika Anda."
+        },
+        "asset": {
+            "title": "Beragun Aset",
+            "desc": "Aset dunia nyata dengan nilai dan utilitas yang nyata."
+        },
+        "accessible": {
+            "title": "Dapat Diakses",
+            "desc": "Membuka hambatan masuk untuk real estat global."
+        }
+    },
+    "footer": {
+        "links": {
+            "home": "Beranda",
+            "properties": "Properti",
+            "about": "Tentang",
+            "press": "Pers",
+            "shariah": "Dewan Syariah",
+            "legal": "Legal"
+        },
+        "disclaimer1": "Nomadian Investment Management LLC adalah penasihat investasi terdaftar.",
+        "disclaimer2": "Investasi melibatkan risiko, termasuk kemungkinan kehilangan pokok. Kinerja masa lalu tidak menjamin hasil di masa depan.",
+        "copyright": "© 2026 Nomadian. Hak cipta dilindungi undang-undang."
+    }
+}

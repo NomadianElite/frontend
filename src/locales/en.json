@@ -1,0 +1,112 @@
+{
+    "nav": {
+        "strategies": "Strategies",
+        "philosophy": "Philosophy",
+        "about": "About",
+        "login": "Log In",
+        "getStarted": "Get Started"
+    },
+    "hero": {
+        "title": "Invest in Premium Hotel Rooms in Saudi Arabia",
+        "emailPlaceholder": "Enter email for waitlist...",
+        "joinWaitlist": "Join Waitlist",
+        "joinedMessage": "You're on the list! We'll be in touch soon.",
+        "yield": "Avg. Annual Yield",
+        "managed": "Hotels Managed"
+    },
+    "services": {
+        "title": "Service you expect from top-tier hospitality, tailored for investors",
+        "items": [
+            {
+                "title": "Profit Sharing Model",
+                "desc": "Earn passive income from every booking made in the hotel rooms you invest in."
+            },
+            {
+                "title": "Shariah Compliant",
+                "desc": "All our investment structures and hotel operations strictly adhere to Islamic finance principles."
+            },
+            {
+                "title": "Hassle-Free Management",
+                "desc": "Our partners handle maintenance, booking, and guest services. You just track your returns."
+            },
+            {
+                "title": "Prime Locations",
+                "desc": "Focusing on high-demand areas in Makkah and Madinah for maximum occupancy."
+            }
+        ]
+    },
+    "awards": {
+        "title": "Award-winning management,\nbuilt to grow wealth",
+        "subtitle": "Recognized for excellence in hospitality asset management.",
+        "cta": "See our properties"
+    },
+    "fees": {
+        "title": "Transparent structures aligned with your success",
+        "nomadian": {
+            "title": "NOMADIAN",
+            "features": [
+                "Management Fee (Performance-based)",
+                "Full Ownership Transparency",
+                "Quarterly Dividends"
+            ],
+            "cta": "Get Started"
+        },
+        "traditional": {
+            "title": "TRADITIONAL REAL ESTATE",
+            "features": [
+                "High Capital Requirement",
+                "Complex Legal Processes",
+                "Maintenance Headaches"
+            ],
+            "standard": "Industry Standard"
+        }
+    },
+    "caseStudy": {
+        "title": "We help investors diversify their portfolio into high-yield real assets",
+        "label": "CASE STUDY",
+        "challenge": {
+            "title": "The Challenge",
+            "desc": "Finding reliable, Shariah-compliant real estate investments accessible to non-residents."
+        },
+        "solution": {
+            "title": "The Solution",
+            "desc": "Fractionalized ownership of hotel room leases in high-traffic pilgrimage sites."
+        },
+        "outcome": {
+            "title": "The Outcome",
+            "desc": "Consistent rental yield and asset appreciation without management overhead."
+        }
+    },
+    "team": {
+        "experts": "Experts from Hospitality & Web3 to\nmanage your assets",
+        "app": "Our beautifully simple app\nlets you track dividends on the go"
+    },
+    "philosophy": {
+        "title": "Our Thinking",
+        "faith": {
+            "title": "Faith-Driven",
+            "desc": "Investments that align with your values and ethical standards."
+        },
+        "asset": {
+            "title": "Asset-Backed",
+            "desc": "Real world assets with tangible value and utility."
+        },
+        "accessible": {
+            "title": "Accessible",
+            "desc": "Breaking down barriers to entry for global real estate."
+        }
+    },
+    "footer": {
+        "links": {
+            "home": "Home",
+            "properties": "Properties",
+            "about": "About",
+            "press": "Press",
+            "shariah": "Shariah Board",
+            "legal": "Legal"
+        },
+        "disclaimer1": "Nomadian Investment Management LLC is a registered investment adviser.",
+        "disclaimer2": "Investing involves risk, including the possible loss of principal. Past performance is no guarantee of future results.",
+        "copyright": "© 2026 Nomadian. All rights reserved."
+    }
+}
