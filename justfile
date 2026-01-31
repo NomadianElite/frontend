@@ -67,6 +67,37 @@ push:
     echo "✅ Production deployment complete!"
 
 # =============================================================================
+# Supabase Edge Functions
+# =============================================================================
+
+# Deploy Edge Function to Supabase
+deploy-functions:
+    bunx supabase functions deploy send-welcome-email --project-ref $SUPABASE_PROJECT_REF
+
+# Set Resend API key secret
+set-resend-secret:
+    bunx supabase secrets set RESEND_API_KEY=re_hkAi38ZW_PPvbXBaYre27wk6q2bcq8rCM --project-ref $SUPABASE_PROJECT_REF
+
+# Deploy Edge Function and set secrets (all-in-one)
+deploy-email:
+    #!/usr/bin/env bash
+    set -euo pipefail
+    
+    if [ -z "${SUPABASE_PROJECT_REF:-}" ]; then
+        echo "❌ Error: SUPABASE_PROJECT_REF not set"
+        echo "   Run: export SUPABASE_PROJECT_REF=your-project-ref"
+        exit 1
+    fi
+    
+    echo "🚀 Deploying send-welcome-email function..."
+    bunx supabase functions deploy send-welcome-email --project-ref $SUPABASE_PROJECT_REF
+    
+    echo "🔐 Setting RESEND_API_KEY secret..."
+    bunx supabase secrets set RESEND_API_KEY=re_hkAi38ZW_PPvbXBaYre27wk6q2bcq8rCM --project-ref $SUPABASE_PROJECT_REF
+    
+    echo "✅ Edge function deployed and secrets configured!"
+
+# =============================================================================
 # Utilities
 # =============================================================================
 
