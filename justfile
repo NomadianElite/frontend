@@ -12,7 +12,7 @@ set windows-shell := ["powershell.exe", "-NoLogo", "-Command"]
 install:
     bun install
 
-# Start development server
+# Start local development server
 dev:
     bun run dev
 
@@ -40,23 +40,31 @@ qa: typecheck lint build
 # Deployment
 # =============================================================================
 
-# Deploy to Cloudflare Pages (production)
-deploy:
+# Deploy to dev.nomadianelite.com
+push-dev:
+    #!/usr/bin/env bash
+    set -euo pipefail
+    
+    echo "🔨 Building for dev..."
+    bun run build
+    
+    echo "🚀 Deploying to dev.nomadianelite.com..."
+    bunx wrangler pages deploy dist --project-name=nomadian-frontend --branch=dev
+    
+    echo "✅ Dev deployment complete! → dev.nomadianelite.com"
+
+# Deploy to production (nomadianelite.com)
+push:
     #!/usr/bin/env bash
     set -euo pipefail
     
     echo "🔨 Building for production..."
     bun run build
     
-    echo "🚀 Deploying to Cloudflare Pages..."
+    echo "🚀 Deploying to production..."
     bunx wrangler pages deploy dist --project-name=nomadian-frontend
     
-    echo "✅ Deployment complete!"
-
-# Deploy to preview environment
-deploy-preview:
-    bun run build
-    bunx wrangler pages deploy dist --project-name=nomadian-frontend --branch=preview
+    echo "✅ Production deployment complete!"
 
 # =============================================================================
 # Utilities

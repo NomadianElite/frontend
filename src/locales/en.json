@@ -11,8 +11,8 @@
         "emailPlaceholder": "Enter email for waitlist...",
         "joinWaitlist": "Join Waitlist",
         "joinedMessage": "You're on the list! We'll be in touch soon.",
-        "yield": "Avg. Annual Yield",
-        "managed": "Hotels Managed"
+        "yield": "Min. Investment",
+        "managed": "Shariah Compliant"
     },
     "services": {
         "title": "Service you expect from top-tier hospitality, tailored for investors",
@@ -96,6 +96,59 @@
             "desc": "Breaking down barriers to entry for global real estate."
         }
     },
+    "pages": {
+        "strategies": {
+            "title": "Strategies",
+            "intro": "Our investment strategies are designed for long-term wealth creation through carefully selected hotel properties in prime locations across Saudi Arabia.",
+            "comingSoonTitle": "Coming Soon",
+            "comingSoonDesc": "We're working on detailed information about our investment strategies. Join our waitlist to be the first to know when we launch."
+        },
+        "philosophy": {
+            "title": "Philosophy",
+            "faith": {
+                "title": "🕌 Faith-Driven Investments",
+                "desc": "All our investment structures and hotel operations strictly adhere to Islamic finance principles. We believe in ethical investing that aligns with your values."
+            },
+            "asset": {
+                "title": "🛡️ Asset-Backed Security",
+                "desc": "Every investment is backed by real, tangible hotel assets. No speculation, no derivatives — just real property generating real returns."
+            },
+            "accessible": {
+                "title": "🌐 Global Accessibility",
+                "desc": "We're breaking down barriers to premium real estate investment, making it accessible to investors worldwide regardless of their location."
+            }
+        },
+        "about": {
+            "title": "About Nomadian",
+            "story1": "When we looked at the hospitality investment landscape in Saudi Arabia, we saw an industry ripe for transformation. Traditional hotel investments required massive capital, complex legal structures, and were accessible only to the ultra-wealthy.",
+            "story2": "We knew there had to be a better way.",
+            "story3": "In 2024, Nomadian was born from a simple belief: premium hospitality investments should be accessible to everyone. By leveraging technology and innovative ownership structures, we've created a platform that democratizes access to Saudi Arabia's booming tourism sector — aligned with Vision 2030's transformative goals.",
+            "story4": "Nomadian was built by investors, for investors. We're proud to use our own platform and to help others participate in the future of hospitality — where everyone can own a piece of the kingdom's most valuable properties.",
+            "teamPhotoPlaceholder": "Team photo coming soon",
+            "visionLabel": "Our Vision",
+            "visionText": "To become the leading platform for Shariah-compliant hospitality investments, enabling investors worldwide to participate in Saudi Arabia's extraordinary growth story.",
+            "missionLabel": "Our Mission",
+            "missionText": "Nomadian bridges the gap between premium hotel real estate and everyday investors. Through our unique and transparent platform, we help individuals build wealth through carefully vetted hospitality assets that generate consistent returns.",
+            "valuesTitle": "What We Stand For",
+            "values": [
+                {
+                    "icon": "🕌",
+                    "title": "Shariah Compliant",
+                    "desc": "All investments follow strict Islamic finance principles, vetted by our Shariah advisory board."
+                },
+                {
+                    "icon": "🔍",
+                    "title": "Full Transparency",
+                    "desc": "Real-time reporting, clear ownership records, and complete visibility into your investments."
+                },
+                {
+                    "icon": "🤝",
+                    "title": "Aligned Interests",
+                    "desc": "We only succeed when you succeed. Our fee structure ensures our goals are always aligned."
+                }
+            ]
+        }
+    },
     "footer": {
         "links": {
             "home": "Home",
@@ -107,6 +160,7 @@
         },
         "disclaimer1": "Nomadian Investment Management LLC is a registered investment adviser.",
         "disclaimer2": "Investing involves risk, including the possible loss of principal. Past performance is no guarantee of future results.",
-        "copyright": "© 2026 Nomadian. All rights reserved."
+        "copyright": "© 2026 Nomadian. All rights reserved.",
+        "backToHome": "Back to Home"
     }
 }

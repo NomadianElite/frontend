@@ -1,0 +1,223 @@
+<script setup lang="ts">
+import { ref, onMounted, computed } from 'vue'
+import { useI18n } from 'vue-i18n'
+import { RouterLink } from 'vue-router'
+
+const { t, tm, locale } = useI18n()
+const isDark = ref(false)
+const isMobileMenuOpen = ref(false)
+
+const languages = [
+  { code: 'en', label: 'English', dir: 'ltr' },
+  { code: 'ar', label: 'العربية', dir: 'rtl' },
+  { code: 'id', label: 'Bahasa Indonesia', dir: 'ltr' }
+]
+
+const currentLang = computed(() => {
+    return languages.find(l => l.code === locale.value) || languages[0]
+})
+
+const changeLanguage = (code: string) => {
+    const lang = languages.find(l => l.code === code)
+    if (lang) {
+        locale.value = code
+        localStorage.setItem('locale', code)
+        document.documentElement.dir = lang.dir
+        document.documentElement.lang = code
+    }
+}
+
+const toggleTheme = () => {
+  isDark.value = !isDark.value
+  if (isDark.value) {
+    document.documentElement.classList.add('dark')
+    localStorage.setItem('theme', 'dark')
+  } else {
+    document.documentElement.classList.remove('dark')
+    localStorage.setItem('theme', 'light')
+  }
+}
+
+const toggleMobileMenu = () => {
+    isMobileMenuOpen.value = !isMobileMenuOpen.value
+    document.body.style.overflow = isMobileMenuOpen.value ? 'hidden' : ''
+}
+
+onMounted(() => {
+  const savedTheme = localStorage.getItem('theme')
+  if (savedTheme === 'dark' || (!savedTheme && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+    isDark.value = true
+    document.documentElement.classList.add('dark')
+  }
+  const savedLang = localStorage.getItem('locale')
+  if (savedLang) {
+      const langConfig = languages.find(l => l.code === savedLang)
+      if (langConfig) {
+          document.documentElement.dir = langConfig.dir
+          document.documentElement.lang = savedLang
+      }
+  }
+})
+</script>
+
+<template>
+  <div class="min-h-screen bg-[#FDFBF7] dark:bg-bg-primary text-bg-primary dark:text-text-primary font-sans transition-colors duration-300">
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-[#FDFBF7]/90 dark:bg-bg-primary/90 backdrop-blur-md border-b border-gray-200/50 dark:border-border transition-colors duration-300">
+      <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+        <RouterLink to="/" class="flex items-center">
+          <img v-if="isDark" src="/images/logo_net_white.png" alt="Nomadian Logo" class="h-32 w-auto" />
+          <img v-else src="/images/logo_net_black.png" alt="Nomadian Logo" class="h-32 w-auto" />
+        </RouterLink>
+        
+        <!-- Desktop Nav -->
+        <div class="hidden md:flex items-center gap-6">
+            <div class="flex items-center space-x-8 rtl:space-x-reverse text-sm font-medium text-gray-800 dark:text-gray-200">
+                <RouterLink to="/" class="hover:text-blue-600 dark:hover:text-white transition-colors">{{ t('footer.links.home') }}</RouterLink>
+                <RouterLink to="/strategies" class="hover:text-blue-600 dark:hover:text-white transition-colors">{{ t('nav.strategies') }}</RouterLink>
+                <RouterLink to="/philosophy" class="hover:text-blue-600 dark:hover:text-white transition-colors">{{ t('nav.philosophy') }}</RouterLink>
+                <RouterLink to="/about" class="hover:text-blue-600 dark:hover:text-white transition-colors">{{ t('nav.about') }}</RouterLink>
+            </div>
+            
+            <div class="flex items-center gap-3 border-l pl-6 rtl:pl-0 rtl:border-l-0 rtl:border-r rtl:pr-6 border-gray-300 dark:border-gray-700">
+                <div class="relative group">
+                    <button class="flex items-center gap-1 text-sm font-medium hover:text-blue-600 dark:hover:text-white">
+                        <span>{{ currentLang.code.toUpperCase() }}</span>
+                        <span class="text-[10px]">▼</span>
+                    </button>
+                    <div class="absolute top-full right-0 rtl:right-auto rtl:left-0 mt-2 w-32 bg-white dark:bg-bg-card rounded-lg shadow-lg border border-gray-100 dark:border-border py-1 invisible opacity-0 group-hover:visible group-hover:opacity-100 transition-all transform origin-top-right rtl:origin-top-left z-50">
+                        <button 
+                            v-for="lang in languages" 
+                            :key="lang.code"
+                            @click="changeLanguage(lang.code)"
+                            class="w-full text-left rtl:text-right px-4 py-2 text-sm hover:bg-gray-50 dark:hover:bg-bg-elevated transition-colors"
+                            :class="{'font-bold text-blue-600': locale === lang.code}"
+                        >
+                            {{ lang.label }}
+                        </button>
+                    </div>
+                </div>
+                <button @click="toggleTheme" class="p-2 rounded-full hover:bg-gray-100 dark:hover:bg-white/10 transition-colors">
+                    <span v-if="isDark">☀️</span>
+                    <span v-else>🌙</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Toggle -->
+        <div class="flex items-center gap-4 md:hidden">
+            <button @click="toggleTheme" class="p-2 rounded-full hover:bg-gray-100 dark:hover:bg-white/10 transition-colors">
+                <span v-if="isDark">☀️</span>
+                <span v-else>🌙</span>
+            </button>
+            <button @click="toggleMobileMenu" class="p-2 -mr-2">
+                <div class="w-6 h-5 flex flex-col justify-between">
+                    <span class="w-full h-0.5 bg-current transform transition-transform" :class="{'rotate-45 translate-y-2': isMobileMenuOpen}"></span>
+                    <span class="w-full h-0.5 bg-current opacity-100 transition-opacity" :class="{'opacity-0': isMobileMenuOpen}"></span>
+                    <span class="w-full h-0.5 bg-current transform transition-transform" :class="{'-rotate-45 -translate-y-2.5': isMobileMenuOpen}"></span>
+                </div>
+            </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div v-if="isMobileMenuOpen" class="fixed inset-0 z-40 bg-[#FDFBF7] dark:bg-bg-primary pt-24 px-6 md:hidden">
+        <div class="flex flex-col space-y-6 text-xl font-medium">
+             <RouterLink to="/" @click="toggleMobileMenu" class="border-b border-gray-200 dark:border-gray-800 pb-4">{{ t('footer.links.home') }}</RouterLink>
+             <RouterLink to="/strategies" @click="toggleMobileMenu" class="border-b border-gray-200 dark:border-gray-800 pb-4">{{ t('nav.strategies') }}</RouterLink>
+             <RouterLink to="/philosophy" @click="toggleMobileMenu" class="border-b border-gray-200 dark:border-gray-800 pb-4">{{ t('nav.philosophy') }}</RouterLink>
+             <RouterLink to="/about" @click="toggleMobileMenu" class="border-b border-gray-200 dark:border-gray-800 pb-4">{{ t('nav.about') }}</RouterLink>
+             
+             <div class="pt-4 flex gap-2 overflow-x-auto pb-2">
+                 <button 
+                    v-for="lang in languages"
+                    :key="lang.code"
+                    @click="changeLanguage(lang.code)"
+                    class="px-4 py-2 rounded-full border text-sm whitespace-nowrap"
+                    :class="locale === lang.code ? 'border-black dark:border-white bg-black dark:bg-white text-white dark:text-black' : 'border-gray-300 dark:border-gray-700'"
+                 >
+                    {{ lang.label }}
+                 </button>
+             </div>
+        </div>
+    </div>
+
+    <main>
+      <!-- About Hero Section -->
+      <section class="py-16 md:py-24 px-6">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-20 items-start">
+          <div>
+            <h1 class="text-4xl md:text-5xl font-serif font-medium mb-8">{{ t('pages.about.title') }}</h1>
+            
+            <div class="space-y-6 text-gray-700 dark:text-gray-300 leading-relaxed">
+              <p>{{ t('pages.about.story1') }}</p>
+              <p class="font-medium text-bg-primary dark:text-white">{{ t('pages.about.story2') }}</p>
+              <p>{{ t('pages.about.story3') }}</p>
+              <p>{{ t('pages.about.story4') }}</p>
+            </div>
+          </div>
+          
+          <div class="relative">
+            <div class="aspect-[4/3] bg-gray-100 dark:bg-bg-card rounded-2xl overflow-hidden flex items-center justify-center border border-gray-200 dark:border-border">
+              <div class="text-center p-8">
+                <div class="text-6xl mb-4 opacity-30">👥</div>
+                <p class="text-gray-400 dark:text-gray-600 text-sm">{{ t('pages.about.teamPhotoPlaceholder') }}</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Vision & Mission Section -->
+      <section class="bg-[#6B7B6A] text-white py-16 md:py-24 px-6">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-20">
+          <div>
+            <p class="text-sm uppercase tracking-wide text-white/70 mb-6">{{ t('pages.about.visionLabel') }}</p>
+            <h2 class="text-3xl md:text-4xl font-serif leading-tight">
+              {{ t('pages.about.visionText') }}
+            </h2>
+          </div>
+          
+          <div>
+            <p class="text-sm uppercase tracking-wide text-white/70 mb-6">{{ t('pages.about.missionLabel') }}</p>
+            <p class="text-xl leading-relaxed mb-8">
+              {{ t('pages.about.missionText') }}
+            </p>
+            
+            <!-- Hotel Image -->
+            <div class="aspect-[4/3] rounded-xl overflow-hidden">
+              <img src="/images/hotel_about.jpg" alt="Premium Hotel Property" class="w-full h-full object-cover" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Values Section -->
+      <section class="py-16 md:py-24 px-6">
+        <div class="max-w-7xl mx-auto">
+          <h2 class="text-3xl font-serif mb-12 text-center">{{ t('pages.about.valuesTitle') }}</h2>
+          
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div v-for="(value, index) in (tm('pages.about.values') as any[])" :key="index" class="text-center p-8 bg-white dark:bg-bg-card rounded-2xl border border-gray-100 dark:border-border">
+              <div class="text-4xl mb-4">{{ value.icon }}</div>
+              <h3 class="font-bold text-lg mb-2">{{ value.title }}</h3>
+              <p class="text-gray-600 dark:text-gray-400 text-sm">{{ value.desc }}</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-bg-primary text-white py-12 px-6 dark:bg-black dark:border-t dark:border-border">
+      <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+        <div class="font-bold text-xl">Nomadian</div>
+        <p class="text-gray-400 text-sm text-center">{{ t('footer.copyright') }}</p>
+        <RouterLink to="/" class="text-gray-400 hover:text-white transition-colors text-sm">
+          {{ t('footer.backToHome') }} →
+        </RouterLink>
+      </div>
+    </footer>
+  </div>
+</template>

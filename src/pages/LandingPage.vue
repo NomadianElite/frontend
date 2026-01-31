@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { ref, onMounted, computed, watch } from 'vue'
 import { useI18n } from 'vue-i18n'
+import { RouterLink } from 'vue-router'
 
 const { t, tm, locale } = useI18n()
 const email = ref('')
@@ -121,18 +122,18 @@ onMounted(() => {
       <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
         <div class="flex items-center space-x-2">
           <!-- Logo Switching -->
-          <img v-if="isDark" src="/images/logo_net_white.png" alt="Nomadian Logo" class="h-8 w-auto" />
-          <img v-else src="/images/logo_net_black.png" alt="Nomadian Logo" class="h-8 w-auto" />
+          <img v-if="isDark" src="/images/logo_net_white.png" alt="Nomadian Logo" class="h-32 w-auto" />
+          <img v-else src="/images/logo_net_black.png" alt="Nomadian Logo" class="h-32 w-auto" />
           <span class="font-bold text-xl tracking-tight hidden">Nomadian</span>
         </div>
         
         <!-- Desktop Nav -->
         <div class="hidden md:flex items-center gap-6">
             <div class="flex items-center space-x-8 rtl:space-x-reverse text-sm font-medium text-gray-800 dark:text-gray-200">
-                <a href="#" class="hover:text-blue-600 dark:hover:text-white transition-colors">{{ t('nav.strategies') }}</a>
-                <a href="#" class="hover:text-blue-600 dark:hover:text-white transition-colors">{{ t('nav.philosophy') }}</a>
-                <a href="#" class="hover:text-blue-600 dark:hover:text-white transition-colors">{{ t('nav.about') }}</a>
-                <a href="#" class="hover:text-blue-600 dark:hover:text-white transition-colors">{{ t('nav.login') }}</a>
+                <RouterLink to="/" class="hover:text-blue-600 dark:hover:text-white transition-colors">{{ t('footer.links.home') }}</RouterLink>
+                <RouterLink to="/strategies" class="hover:text-blue-600 dark:hover:text-white transition-colors">{{ t('nav.strategies') }}</RouterLink>
+                <RouterLink to="/philosophy" class="hover:text-blue-600 dark:hover:text-white transition-colors">{{ t('nav.philosophy') }}</RouterLink>
+                <RouterLink to="/about" class="hover:text-blue-600 dark:hover:text-white transition-colors">{{ t('nav.about') }}</RouterLink>
             </div>
             
             <div class="flex items-center gap-3 border-l pl-6 rtl:pl-0 rtl:border-l-0 rtl:border-r rtl:pr-6 border-gray-300 dark:border-gray-700">
@@ -161,10 +162,6 @@ onMounted(() => {
                     <span v-else>🌙</span>
                 </button>
             </div>
-
-            <button class="bg-bg-primary dark:bg-white text-white dark:text-bg-primary px-5 py-2.5 rounded-full hover:bg-black/90 dark:hover:bg-gray-200 transition-colors font-medium text-sm">
-                {{ t('nav.getStarted') }}
-            </button>
         </div>
 
         <!-- Mobile Toggle -->
@@ -190,10 +187,10 @@ onMounted(() => {
     <!-- Mobile Menu Overlay -->
     <div v-if="isMobileMenuOpen" class="fixed inset-0 z-40 bg-[#FDFBF7] dark:bg-bg-primary pt-24 px-6 md:hidden">
         <div class="flex flex-col space-y-6 text-xl font-medium">
-             <a href="#" class="border-b border-gray-200 dark:border-gray-800 pb-4">{{ t('nav.strategies') }}</a>
-             <a href="#" class="border-b border-gray-200 dark:border-gray-800 pb-4">{{ t('nav.philosophy') }}</a>
-             <a href="#" class="border-b border-gray-200 dark:border-gray-800 pb-4">{{ t('nav.about') }}</a>
-             <a href="#" class="border-b border-gray-200 dark:border-gray-800 pb-4">{{ t('nav.login') }}</a>
+             <RouterLink to="/" @click="toggleMobileMenu" class="border-b border-gray-200 dark:border-gray-800 pb-4">{{ t('footer.links.home') }}</RouterLink>
+             <RouterLink to="/strategies" @click="toggleMobileMenu" class="border-b border-gray-200 dark:border-gray-800 pb-4">{{ t('nav.strategies') }}</RouterLink>
+             <RouterLink to="/philosophy" @click="toggleMobileMenu" class="border-b border-gray-200 dark:border-gray-800 pb-4">{{ t('nav.philosophy') }}</RouterLink>
+             <RouterLink to="/about" @click="toggleMobileMenu" class="border-b border-gray-200 dark:border-gray-800 pb-4">{{ t('nav.about') }}</RouterLink>
              
              <!-- Mobile Config -->
              <div class="pt-4 flex flex-col gap-4">
@@ -208,16 +205,13 @@ onMounted(() => {
                         {{ lang.label }}
                      </button>
                  </div>
-                 <button class="w-full bg-bg-primary dark:bg-white text-white dark:text-bg-primary px-5 py-4 rounded-xl font-bold">
-                    {{ t('nav.getStarted') }}
-                </button>
              </div>
         </div>
     </div>
 
     <main>
       <!-- Hero Section -->
-      <section class="pt-12 md:pt-20 pb-20 md:pb-32 px-6 max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+      <section id="waitlist" class="pt-12 md:pt-20 pb-20 md:pb-32 px-6 max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center scroll-mt-24">
         <div class="order-2 md:order-1">
           <h1 class="text-4xl md:text-5xl lg:text-7xl font-serif font-medium leading-[1.1] mb-8 text-bg-primary dark:text-white">
             {{ t('hero.title') }}
@@ -249,11 +243,11 @@ onMounted(() => {
 
            <div class="flex items-center space-x-8 rtl:space-x-reverse text-sm font-medium border-t border-gray-200 dark:border-border pt-8 text-bg-primary dark:text-white">
              <div>
-                <div class="text-2xl font-serif mb-1">12%</div>
+                <div class="text-2xl font-serif mb-1">$1,000</div>
                 <div class="text-gray-500 dark:text-gray-400">{{ t('hero.yield') }}</div>
              </div>
               <div>
-                <div class="text-2xl font-serif mb-1">50+</div>
+                <div class="text-2xl font-serif mb-1">100%</div>
                 <div class="text-gray-500 dark:text-gray-400">{{ t('hero.managed') }}</div>
              </div>
            </div>
@@ -323,7 +317,7 @@ onMounted(() => {
                         <ul class="space-y-4 text-gray-300 mb-10">
                             <li v-for="feat in (tm('fees.nomadian.features') as string[])" :key="feat" class="flex items-center gap-3">✓ {{ feat }}</li>
                         </ul>
-                        <button class="w-full bg-white text-bg-primary py-3 rounded-lg font-medium hover:bg-gray-100 transition-colors">{{ t('fees.nomadian.cta') }}</button>
+                        <a href="#waitlist" class="block w-full bg-white text-bg-primary py-3 rounded-lg font-medium hover:bg-gray-100 transition-colors text-center">{{ t('fees.nomadian.cta') }}</a>
                     </div>
                 </div>
 

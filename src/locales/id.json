@@ -11,8 +11,8 @@
         "emailPlaceholder": "Masukkan email untuk waitlist...",
         "joinWaitlist": "Gabung Waitlist",
         "joinedMessage": "Anda sudah terdaftar! Kami akan segera menghubungi Anda.",
-        "yield": "Rata-rata Yield Tahunan",
-        "managed": "Hotel Dikelola"
+        "yield": "Investasi Min.",
+        "managed": "Sesuai Syariah"
     },
     "services": {
         "title": "Layanan setara hospitalitas kelas atas, disesuaikan untuk investor",
@@ -96,6 +96,59 @@
             "desc": "Membuka hambatan masuk untuk real estat global."
         }
     },
+    "pages": {
+        "strategies": {
+            "title": "Strategi",
+            "intro": "Strategi investasi kami dirancang untuk penciptaan kekayaan jangka panjang melalui properti hotel yang dipilih dengan cermat di lokasi strategis di seluruh Arab Saudi.",
+            "comingSoonTitle": "Segera Hadir",
+            "comingSoonDesc": "Kami sedang menyiapkan informasi detail tentang strategi investasi kami. Bergabunglah dengan waitlist untuk menjadi yang pertama tahu saat kami meluncurkan."
+        },
+        "philosophy": {
+            "title": "Filosofi",
+            "faith": {
+                "title": "🕌 Investasi Berbasis Iman",
+                "desc": "Semua struktur investasi dan operasi hotel kami secara ketat mematuhi prinsip-prinsip keuangan Islam. Kami percaya pada investasi etis yang selaras dengan nilai-nilai Anda."
+            },
+            "asset": {
+                "title": "🛡️ Keamanan Beragun Aset",
+                "desc": "Setiap investasi didukung oleh aset hotel yang nyata dan berwujud. Tanpa spekulasi, tanpa derivatif — hanya properti nyata yang menghasilkan imbal hasil nyata."
+            },
+            "accessible": {
+                "title": "🌐 Aksesibilitas Global",
+                "desc": "Kami mendobrak hambatan terhadap investasi real estat premium, membuatnya dapat diakses oleh investor di seluruh dunia tanpa memandang lokasi mereka."
+            }
+        },
+        "about": {
+            "title": "Tentang Nomadian",
+            "story1": "Ketika kami melihat lanskap investasi perhotelan di Arab Saudi, kami melihat industri yang siap untuk transformasi. Investasi hotel tradisional membutuhkan modal besar, struktur hukum yang kompleks, dan hanya dapat diakses oleh orang sangat kaya.",
+            "story2": "Kami tahu pasti ada cara yang lebih baik.",
+            "story3": "Pada tahun 2024, Nomadian lahir dari keyakinan sederhana: investasi perhotelan premium harus dapat diakses oleh semua orang. Dengan memanfaatkan teknologi dan struktur kepemilikan yang inovatif, kami telah menciptakan platform yang mendemokratisasi akses ke sektor pariwisata Arab Saudi yang sedang berkembang — selaras dengan tujuan transformatif Visi 2030.",
+            "story4": "Nomadian dibangun oleh investor, untuk investor. Kami bangga menggunakan platform kami sendiri dan membantu orang lain berpartisipasi dalam masa depan perhotelan — di mana setiap orang dapat memiliki bagian dari properti paling berharga di kerajaan.",
+            "teamPhotoPlaceholder": "Foto tim segera hadir",
+            "visionLabel": "Visi Kami",
+            "visionText": "Menjadi platform terdepan untuk investasi perhotelan yang sesuai Syariah, memungkinkan investor di seluruh dunia untuk berpartisipasi dalam kisah pertumbuhan luar biasa Arab Saudi.",
+            "missionLabel": "Misi Kami",
+            "missionText": "Nomadian menjembatani kesenjangan antara real estat hotel premium dan investor sehari-hari. Melalui platform kami yang unik dan transparan, kami membantu individu membangun kekayaan melalui aset perhotelan yang diperiksa dengan cermat yang menghasilkan imbal hasil konsisten.",
+            "valuesTitle": "Yang Kami Perjuangkan",
+            "values": [
+                {
+                    "icon": "🕌",
+                    "title": "Sesuai Syariah",
+                    "desc": "Semua investasi mengikuti prinsip keuangan Islam yang ketat, diverifikasi oleh dewan penasihat Syariah kami."
+                },
+                {
+                    "icon": "🔍",
+                    "title": "Transparansi Penuh",
+                    "desc": "Pelaporan real-time, catatan kepemilikan yang jelas, dan visibilitas lengkap terhadap investasi Anda."
+                },
+                {
+                    "icon": "🤝",
+                    "title": "Kepentingan Selaras",
+                    "desc": "Kami hanya sukses ketika Anda sukses. Struktur biaya kami memastikan tujuan kami selalu selaras."
+                }
+            ]
+        }
+    },
     "footer": {
         "links": {
             "home": "Beranda",
@@ -107,6 +160,7 @@
         },
         "disclaimer1": "Nomadian Investment Management LLC adalah penasihat investasi terdaftar.",
         "disclaimer2": "Investasi melibatkan risiko, termasuk kemungkinan kehilangan pokok. Kinerja masa lalu tidak menjamin hasil di masa depan.",
-        "copyright": "© 2026 Nomadian. Hak cipta dilindungi undang-undang."
+        "copyright": "© 2026 Nomadian. Hak cipta dilindungi undang-undang.",
+        "backToHome": "Kembali ke Beranda"
     }
 }

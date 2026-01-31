@@ -3,7 +3,10 @@ import { createApp } from 'vue'
 import { createI18n } from 'vue-i18n'
 import { createRouter, createWebHistory } from 'vue-router'
 import App from './App.vue'
+import AboutPage from './pages/AboutPage.vue'
 import LandingPage from './pages/LandingPage.vue'
+import PhilosophyPage from './pages/PhilosophyPage.vue'
+import StrategiesPage from './pages/StrategiesPage.vue'
 import './styles/main.css'
 
 import ar from './locales/ar.json'
@@ -17,6 +20,21 @@ const router = createRouter({
             path: '/',
             name: 'landing',
             component: LandingPage
+        },
+        {
+            path: '/strategies',
+            name: 'strategies',
+            component: StrategiesPage
+        },
+        {
+            path: '/philosophy',
+            name: 'philosophy',
+            component: PhilosophyPage
+        },
+        {
+            path: '/about',
+            name: 'about',
+            component: AboutPage
         }
     ]
 })
