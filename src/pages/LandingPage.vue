@@ -2,6 +2,7 @@
 import { ref, onMounted, computed, watch } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { RouterLink } from 'vue-router'
+import { supabase } from '@/lib/supabase'
 
 const { t, tm, locale } = useI18n()
 const email = ref('')
@@ -61,16 +62,48 @@ const toggleMobileMenu = () => {
     }
 }
 
-// Waitlist
+// Early Access
+const errorMessage = ref('')
+
 const handleJoin = async () => {
   if (!email.value) return
   
   loading.value = true
-  // Mock API call
-  await new Promise(resolve => setTimeout(resolve, 1000))
-  loading.value = false
-  joined.value = true
-  email.value = ''
+  errorMessage.value = ''
+  
+  const userEmail = email.value // Store before clearing
+  
+  try {
+    // Insert email into early_access table
+    const { error } = await supabase
+      .from('early_access')
+      .insert({ email: userEmail })
+    
+    if (error) {
+      if (error.code === '23505') {
+        // Duplicate email - but still show success to user
+        joined.value = true
+      } else {
+        throw error
+      }
+    } else {
+      joined.value = true
+      
+      // Send welcome email via Edge Function (fire and forget)
+      supabase.functions.invoke('send-welcome-email', {
+        body: { email: userEmail }
+      }).catch(err => {
+        console.warn('Welcome email failed (non-blocking):', err)
+      })
+    }
+    
+    email.value = ''
+  } catch (err: any) {
+    console.error('Early access error:', err)
+    errorMessage.value = 'Something went wrong. Please try again.'
+  } finally {
+    loading.value = false
+  }
 }
 
 onMounted(() => {

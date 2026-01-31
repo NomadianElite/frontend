@@ -159,11 +159,8 @@ onMounted(() => {
           </div>
           
           <div class="relative">
-            <div class="aspect-[4/3] bg-gray-100 dark:bg-bg-card rounded-2xl overflow-hidden flex items-center justify-center border border-gray-200 dark:border-border">
-              <div class="text-center p-8">
-                <div class="text-6xl mb-4 opacity-30">👥</div>
-                <p class="text-gray-400 dark:text-gray-600 text-sm">{{ t('pages.about.teamPhotoPlaceholder') }}</p>
-              </div>
+            <div class="aspect-[4/3] rounded-2xl overflow-hidden border border-gray-200 dark:border-border">
+              <img src="/images/hotel_about.jpg" alt="Premium Hotel Property" class="w-full h-full object-cover" />
             </div>
           </div>
         </div>

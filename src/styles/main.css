@@ -10,4 +10,20 @@
     body {
         @apply antialiased;
     }
+
+    /* Use IBM Plex Sans Arabic for Arabic content */
+    html[dir="rtl"] body,
+    html[lang="ar"] body {
+        font-family: 'IBM Plex Sans Arabic', 'Inter', sans-serif;
+        letter-spacing: 0.02em;
+        line-height: 1.8;
+    }
+
+    /* Override font-serif for Arabic to use IBM Plex Sans Arabic */
+    html[dir="rtl"] .font-serif,
+    html[lang="ar"] .font-serif {
+        font-family: 'IBM Plex Sans Arabic', sans-serif !important;
+        letter-spacing: 0.02em;
+        line-height: 1.4;
+    }
 }
