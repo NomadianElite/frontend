@@ -190,6 +190,74 @@ onMounted(() => {
         </div>
       </section>
 
+      <!-- Team Section -->
+      <section class="bg-bg-primary dark:bg-black py-16 md:py-24 px-6">
+        <div class="max-w-7xl mx-auto">
+          <h2 class="text-3xl md:text-4xl font-serif text-white mb-12">{{ t('pages.about.teamTitle') }}</h2>
+          
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div 
+              v-for="(member, index) in (tm('pages.about.team') as any[])" 
+              :key="index" 
+              class="bg-bg-card/50 border border-border/50 rounded-2xl p-6 hover:border-border transition-all duration-300 group"
+            >
+              <!-- Photo -->
+              <div class="aspect-square rounded-xl overflow-hidden bg-gray-200 dark:bg-bg-elevated mb-5">
+                <img v-if="member.photo" :src="member.photo" :alt="member.name" class="w-full h-full object-cover" />
+                <div v-else class="w-full h-full flex items-center justify-center text-gray-400 dark:text-gray-600">
+                  <svg class="w-20 h-20" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+                  </svg>
+                </div>
+              </div>
+              
+              <!-- Info -->
+              <h3 class="text-white font-semibold text-lg">{{ member.name }}</h3>
+              <p class="text-gray-400 text-sm mt-1">{{ member.role }}</p>
+              
+              <!-- Social links -->
+              <div class="flex items-center gap-3 mt-4">
+                <a 
+                  v-if="member.twitter"
+                  :href="member.twitter" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  class="text-gray-500 hover:text-white transition-colors"
+                >
+                  <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                  </svg>
+                </a>
+                <a
+                  v-if="member.linkedin"
+                  :href="member.linkedin"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-gray-500 hover:text-white transition-colors"
+                >
+                  <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                  </svg>
+                </a>
+                <!-- Show placeholder icons when no social links -->
+                <template v-if="!member.twitter && !member.linkedin">
+                  <span class="text-gray-600">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                      <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                    </svg>
+                  </span>
+                  <span class="text-gray-600">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                      <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                    </svg>
+                  </span>
+                </template>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <!-- Values Section -->
       <section class="py-16 md:py-24 px-6">
         <div class="max-w-7xl mx-auto">

@@ -2,165 +2,173 @@
     "nav": {
         "strategies": "Strategi",
         "philosophy": "Filosofi",
-        "about": "Tentang",
+        "about": "Tentang Kami",
         "login": "Masuk",
-        "getStarted": "Mulai Sekarang"
+        "getStarted": "Mulai"
     },
     "hero": {
-        "title": "Investasi Kamar Hotel Premium di Arab Saudi",
-        "emailPlaceholder": "Masukkan email Anda...",
-        "joinWaitlist": "Dapatkan Akses Awal",
-        "joinedMessage": "Anda terdaftar! Kami akan menghubungi saat peluncuran.",
-        "yield": "Investasi Min.",
+        "title": "Ikut Berpartisipasi di Bisnis Hotel Premium Arab Saudi",
+        "emailPlaceholder": "Email kamu...",
+        "joinWaitlist": "Gabung Sekarang",
+        "joinedMessage": "Kamu sudah terdaftar! Kami akan kabari saat launching.",
+        "yield": "Mulai dari",
         "managed": "Sesuai Syariah"
     },
     "services": {
-        "title": "Layanan setara hospitalitas kelas atas, disesuaikan untuk investor",
+        "title": "Kenapa berpartisipasi di proyek Nomadian?",
         "items": [
             {
-                "title": "Model Bagi Hasil",
-                "desc": "Dapatkan penghasilan pasif dari setiap pemesanan yang dilakukan di kamar hotel yang Anda investasikan."
+                "title": "Bagi Hasil yang Fair",
+                "desc": "Dapat bagian dari setiap partisipasi kamu di proyek kamar hotel yang nantinya disewakan."
             },
             {
-                "title": "Sesuai Syariah",
-                "desc": "Semua struktur investasi dan operasi hotel kami mematuhi prinsip-prinsip keuangan Islam."
+                "title": "100% Sesuai Syariah",
+                "desc": "Semua struktur dan operasional hotel kami mengikuti prinsip keuangan Islam."
             },
             {
-                "title": "Manajemen Bebas Repot",
-                "desc": "Mitra kami menangani pemeliharaan, pemesanan, dan layanan tamu. Anda hanya memantau imbal hasil Anda."
+                "title": "Tanpa Ribet",
+                "desc": "Cukup berpartisipasi di proyek hotel yang kami tawarkan dan terima bagi hasil tanpa terlalu pusing soal manajemen."
             },
             {
-                "title": "Lokasi Strategis",
-                "desc": "Berfokus pada area dengan permintaan tinggi di Makkah dan Madinah untuk okupansi maksimal."
+                "title": "Lokasi Prime",
+                "desc": "Fokus di area high-demand: Makkah dan Madinah untuk occupancy maksimal."
             }
         ]
     },
     "awards": {
-        "title": "Manajemen pemenang penghargaan,\ndibangun untuk menumbuhkan kekayaan",
-        "subtitle": "Diakui karena keunggulan dalam manajemen aset perhotelan.",
-        "cta": "Lihat properti kami"
+        "title": "Proyek hotel nyata,\nhasil nyata",
+        "subtitle": "Kami sedang menyiapkan proyek hotel premium di Makkah dan Madinah. Jadilah yang pertama berpartisipasi saat kami live.",
+        "cta": "Coming Soon"
     },
     "fees": {
-        "title": "Struktur transparan yang selaras dengan kesuksesan Anda",
+        "title": "Struktur yang transparan, sejalan dengan kesuksesan bersama",
         "nomadian": {
             "title": "NOMADIAN",
             "features": [
-                "Biaya Manajemen (Berbasis Kinerja)",
-                "Transparansi Kepemilikan Penuh",
-                "Dividen Triwulanan"
+                "Keuntungan maksimal",
+                "Partisipasi Mulai $50",
+                "Bebas Urusan Manajemen"
             ],
             "cta": "Mulai Sekarang"
         },
         "traditional": {
-            "title": "PROPERTI TRADISIONAL",
+            "title": "CARA TRADISIONAL",
             "features": [
-                "Kebutuhan Modal Tinggi",
-                "Proses Hukum yang Rumit",
-                "Masalah Pemeliharaan"
+                "Modal Besar",
+                "Proses Hukum Rumit",
+                "Pusing Maintenance"
             ],
-            "standard": "Standar Industri"
+            "standard": "Standar Lama"
         }
     },
     "caseStudy": {
-        "title": "Kami membantu investor mendiversifikasi portofolio mereka ke aset riil dengan imbal hasil tinggi",
-        "label": "STUDI KASUS",
+        "title": "Kami bantu partisipan diversifikasi portofolio ke aset nyata dengan hasil tinggi",
+        "label": "CASE STUDY",
         "challenge": {
             "title": "Tantangan",
-            "desc": "Mencari investasi properti yang andal dan sesuai Syariah yang dapat diakses oleh non-residen."
+            "desc": "Cari peluang properti yang reliable, Syariah-compliant, dan bisa diakses dari mana aja."
         },
         "solution": {
             "title": "Solusi",
-            "desc": "Kepemilikan fraksional sewa kamar hotel di situs ziarah dengan lalu lintas tinggi."
+            "desc": "Fractional ownership kamar hotel di lokasi ziarah dengan traffic tinggi."
         },
         "outcome": {
             "title": "Hasil",
-            "desc": "Hasil sewa yang konsisten dan apresiasi aset tanpa biaya manajemen tambahan."
+            "desc": "Rental yield konsisten plus asset appreciation, tanpa pusing urusan operasional."
         }
     },
     "team": {
-        "experts": "Para ahli dari Perhotelan & Web3 untuk\nmengelola aset Anda",
-        "app": "Aplikasi kami yang sederhana\nmemudahkan Anda memantau dividen di mana saja"
+        "experts": "Expert dari Hospitality & Web3\nsiap kelola aset bersama",
+        "app": "App yang simple dan clean\nbuat track hasil kamu kapan aja"
     },
     "philosophy": {
-        "title": "Pemikiran Kami",
+        "title": "Cara Pikir Kami",
         "faith": {
-            "title": "Berbasis Iman",
-            "desc": "Investasi yang selaras dengan nilai-nilai dan standar etika Anda."
+            "title": "Faith-First",
+            "desc": "Kolaborasi yang sejalan dengan nilai dan standar etika kamu."
         },
         "asset": {
-            "title": "Beragun Aset",
-            "desc": "Aset dunia nyata dengan nilai dan utilitas yang nyata."
+            "title": "Asset-Backed",
+            "desc": "Real world asset dengan value dan utilitas nyata."
         },
         "accessible": {
-            "title": "Dapat Diakses",
-            "desc": "Membuka hambatan masuk untuk real estat global."
+            "title": "Accessible",
+            "desc": "Buka akses ke properti global yang sebelumnya exclusive."
         }
     },
     "pages": {
         "strategies": {
             "title": "Strategi",
-            "intro": "Strategi investasi kami dirancang untuk penciptaan kekayaan jangka panjang melalui properti hotel yang dipilih dengan cermat di lokasi strategis di seluruh Arab Saudi.",
-            "comingSoonTitle": "Segera Hadir",
-            "comingSoonDesc": "Kami sedang menyiapkan informasi detail tentang strategi investasi kami. Bergabunglah dengan waitlist untuk menjadi yang pertama tahu saat kami meluncurkan."
+            "intro": "Strategi kami didesain untuk long-term growth lewat properti hotel yang dipilih dengan cermat di lokasi strategis Arab Saudi.",
+            "comingSoonTitle": "Coming Soon",
+            "comingSoonDesc": "Kami lagi siapkan info detail tentang strategi kami. Gabung sekarang biar jadi yang pertama tau waktu launching."
         },
         "philosophy": {
             "title": "Filosofi",
             "faith": {
-                "title": "🕌 Investasi Berbasis Iman",
-                "desc": "Semua struktur investasi dan operasi hotel kami secara ketat mematuhi prinsip-prinsip keuangan Islam. Kami percaya pada investasi etis yang selaras dengan nilai-nilai Anda."
+                "title": "🕌 Berbasis Keyakinan",
+                "desc": "Semua struktur dan operasional hotel kami mengikuti prinsip keuangan Islam. Kami percaya pada kolaborasi etis yang sejalan dengan nilai kamu."
             },
             "asset": {
-                "title": "🛡️ Keamanan Beragun Aset",
-                "desc": "Setiap investasi didukung oleh aset hotel yang nyata dan berwujud. Tanpa spekulasi, tanpa derivatif — hanya properti nyata yang menghasilkan imbal hasil nyata."
+                "title": "🛡️ Didukung Aset Nyata",
+                "desc": "Setiap proyek didukung oleh aset hotel yang nyata. Tanpa spekulasi — hanya properti nyata yang menghasilkan keuntungan nyata."
             },
             "accessible": {
-                "title": "🌐 Aksesibilitas Global",
-                "desc": "Kami mendobrak hambatan terhadap investasi real estat premium, membuatnya dapat diakses oleh investor di seluruh dunia tanpa memandang lokasi mereka."
+                "title": "🌐 Akses Global",
+                "desc": "Kami membuka akses ke kepemilikan properti premium, agar bisa dijangkau oleh partisipan di seluruh dunia."
             }
         },
         "about": {
             "title": "Tentang Nomadian",
-            "story1": "Ketika kami melihat lanskap investasi perhotelan di Arab Saudi, kami melihat industri yang siap untuk transformasi. Investasi hotel tradisional membutuhkan modal besar, struktur hukum yang kompleks, dan hanya dapat diakses oleh orang sangat kaya.",
-            "story2": "Kami tahu pasti ada cara yang lebih baik.",
-            "story3": "Pada tahun 2024, Nomadian lahir dari keyakinan sederhana: investasi perhotelan premium harus dapat diakses oleh semua orang. Dengan memanfaatkan teknologi dan struktur kepemilikan yang inovatif, kami telah menciptakan platform yang mendemokratisasi akses ke sektor pariwisata Arab Saudi yang sedang berkembang — selaras dengan tujuan transformatif Visi 2030.",
-            "story4": "Nomadian dibangun oleh investor, untuk investor. Kami bangga menggunakan platform kami sendiri dan membantu orang lain berpartisipasi dalam masa depan perhotelan — di mana setiap orang dapat memiliki bagian dari properti paling berharga di kerajaan.",
-            "teamPhotoPlaceholder": "Foto tim segera hadir",
+            "story1": "Waktu kami lihat landscape hospitality di Arab Saudi, kami lihat industri yang ready untuk transformasi. Traditional hotel ownership butuh modal gede, struktur legal ribet, dan cuma bisa diakses orang super kaya.",
+            "story2": "Kami yakin ada cara yang lebih baik.",
+            "story3": "Di 2024, Nomadian lahir dari satu keyakinan: proyek hotel premium seharusnya bisa diakses oleh semua orang. Dengan memanfaatkan teknologi dan struktur kepemilikan inovatif, kami membangun platform yang membuka akses ke sektor pariwisata Arab Saudi yang sedang berkembang pesat — sejalan dengan visi transformatif Vision 2030.",
+            "story4": "Nomadian dibangun oleh praktisi, untuk partisipan. Kami bangga menggunakan platform kami sendiri dan membantu orang lain berpartisipasi di masa depan industri perhotelan — di mana semua orang bisa memiliki bagian dari properti paling bernilai.",
+            "teamPhotoPlaceholder": "Foto tim coming soon",
             "visionLabel": "Visi Kami",
-            "visionText": "Menjadi platform terdepan untuk investasi perhotelan yang sesuai Syariah, memungkinkan investor di seluruh dunia untuk berpartisipasi dalam kisah pertumbuhan luar biasa Arab Saudi.",
+            "visionText": "Menjadi platform terdepan untuk proyek hotel yang sesuai syariah, memungkinkan partisipan dari seluruh dunia untuk ikut serta dalam pertumbuhan luar biasa Arab Saudi.",
             "missionLabel": "Misi Kami",
-            "missionText": "Nomadian menjembatani kesenjangan antara real estat hotel premium dan investor sehari-hari. Melalui platform kami yang unik dan transparan, kami membantu individu membangun kekayaan melalui aset perhotelan yang diperiksa dengan cermat yang menghasilkan imbal hasil konsisten.",
+            "missionText": "Nomadian menjembatani kesenjangan antara properti hotel premium dan partisipan sehari-hari. Lewat platform yang unik dan transparan, kami membantu individu berkembang bersama melalui aset perhotelan yang terseleksi dengan cermat.",
+            "teamTitle": "Tim Kami",
+            "team": [
+                {
+                    "name": "Rizary",
+                    "role": "Chief Technology Officer",
+                    "photo": "/images/team/rizary.jpg",
+                    "twitter": "https://x.com/rizary_",
+                    "linkedin": "https://www.linkedin.com/in/rizary/"
+                }
+            ],
             "valuesTitle": "Yang Kami Perjuangkan",
             "values": [
                 {
                     "icon": "🕌",
                     "title": "Sesuai Syariah",
-                    "desc": "Semua investasi mengikuti prinsip keuangan Islam yang ketat, diverifikasi oleh dewan penasihat Syariah kami."
+                    "desc": "Semua proyek kami disesuaikan dengan prinsip-prinsip syariah."
                 },
                 {
                     "icon": "🔍",
                     "title": "Transparansi Penuh",
-                    "desc": "Pelaporan real-time, catatan kepemilikan yang jelas, dan visibilitas lengkap terhadap investasi Anda."
+                    "desc": "Laporan secara berkala, catatan kepemilikan yang jelas, dan visibilitas penuh terhadap aset kamu."
                 },
                 {
                     "icon": "🤝",
-                    "title": "Kepentingan Selaras",
-                    "desc": "Kami hanya sukses ketika Anda sukses. Struktur biaya kami memastikan tujuan kami selalu selaras."
+                    "title": "Kepentingan Bersama",
+                    "desc": "Kami hanya sukses kalau kamu sukses. Struktur kami memastikan tujuan kita selalu sejalan."
                 }
             ]
         }
     },
     "footer": {
         "links": {
-            "home": "Beranda",
-            "properties": "Properti",
+            "home": "Home",
             "about": "Tentang",
-            "press": "Pers",
-            "shariah": "Dewan Syariah",
-            "legal": "Legal"
+            "privacy": "Kebijakan Privasi",
+            "terms": "Syarat dan Ketentuan"
         },
-        "disclaimer1": "Nomadian Investment Management LLC adalah penasihat investasi terdaftar.",
-        "disclaimer2": "Investasi melibatkan risiko, termasuk kemungkinan kehilangan pokok. Kinerja masa lalu tidak menjamin hasil di masa depan.",
-        "copyright": "© 2026 Nomadian. Hak cipta dilindungi undang-undang.",
-        "backToHome": "Kembali ke Beranda"
+        "disclaimer1": "Nomadian adalah aplikasi terdesentralisasi yang berfokus pada aset hotel di Arab Saudi.",
+        "disclaimer2": "Partisipasi anda melibatkan risiko, termasuk kemungkinan kerugian. Hasil sebelumnya tidak menjamin hasil di masa depan.",
+        "copyright": "© 2026 Nomadian. All rights reserved.",
+        "backToHome": "Kembali ke Home"
     }
 }

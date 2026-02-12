@@ -7,27 +7,27 @@
         "getStarted": "Get Started"
     },
     "hero": {
-        "title": "Invest in Premium Hotel Rooms in Saudi Arabia",
+        "title": "Participate in Premium Saudi Hotel Business",
         "emailPlaceholder": "Enter your email...",
         "joinWaitlist": "Get Early Access",
         "joinedMessage": "You're in! We'll notify you when we launch.",
-        "yield": "Min. Investment",
+        "yield": "Min. Contribution",
         "managed": "Shariah Compliant"
     },
     "services": {
-        "title": "Service you expect from top-tier hospitality, tailored for investors",
+        "title": "Why participate in Nomadian projects?",
         "items": [
             {
                 "title": "Profit Sharing Model",
-                "desc": "Earn passive income from every booking made in the hotel rooms you invest in."
+                "desc": "Earn your share from every hotel room project you participate in, which will be rented out."
             },
             {
                 "title": "Shariah Compliant",
-                "desc": "All our investment structures and hotel operations strictly adhere to Islamic finance principles."
+                "desc": "All our partnership structures and hotel operations strictly adhere to Islamic finance principles."
             },
             {
                 "title": "Hassle-Free Management",
-                "desc": "Our partners handle maintenance, booking, and guest services. You just track your returns."
+                "desc": "Simply participate in the hotel projects we offer and receive profit sharing without too much worries on management side."
             },
             {
                 "title": "Prime Locations",
@@ -36,18 +36,18 @@
         ]
     },
     "awards": {
-        "title": "Award-winning management,\nbuilt to grow wealth",
-        "subtitle": "Recognized for excellence in hospitality asset management.",
-        "cta": "See our properties"
+        "title": "Real hotel projects,\nreal returns",
+        "subtitle": "We're curating premium hotel projects in Makkah and Madinah. Be among the first to participate when we go live.",
+        "cta": "Coming Soon"
     },
     "fees": {
-        "title": "Transparent structures aligned with your success",
+        "title": "Transparent structures aligned with our mutual success",
         "nomadian": {
             "title": "NOMADIAN",
             "features": [
-                "Management Fee (Performance-based)",
-                "Full Ownership Transparency",
-                "Quarterly Dividends"
+                "Maximum Returns",
+                "$50 Minimum Participation",
+                "Free from Management Burden"
             ],
             "cta": "Get Started"
         },
@@ -57,20 +57,19 @@
                 "High Capital Requirement",
                 "Complex Legal Processes",
                 "Maintenance Headaches"
-            ],
-            "standard": "Industry Standard"
+            ]
         }
     },
     "caseStudy": {
-        "title": "We help investors diversify their portfolio into high-yield real assets",
+        "title": "We help participants diversify their portfolio into high-yield real assets",
         "label": "CASE STUDY",
         "challenge": {
             "title": "The Challenge",
-            "desc": "Finding reliable, Shariah-compliant real estate investments accessible to non-residents."
+            "desc": "Finding reliable, Shariah-compliant property partnerships accessible to non-residents."
         },
         "solution": {
             "title": "The Solution",
-            "desc": "Fractionalized ownership of hotel room leases in high-traffic pilgrimage sites."
+            "desc": "Profit-sharing partnership in hotel room leases at high-traffic pilgrimage sites."
         },
         "outcome": {
             "title": "The Outcome",
@@ -78,14 +77,14 @@
         }
     },
     "team": {
-        "experts": "Experts from Hospitality & Web3 to\nmanage your assets",
-        "app": "Our beautifully simple app\nlets you track dividends on the go"
+        "experts": "Experts from Hospitality & Web3 to\nmanage our shared assets",
+        "app": "Our beautifully simple app\nlets you track your returns on the go"
     },
     "philosophy": {
         "title": "Our Thinking",
         "faith": {
             "title": "Faith-Driven",
-            "desc": "Investments that align with your values and ethical standards."
+            "desc": "Projects that align with your values and ethical standards."
         },
         "asset": {
             "title": "Asset-Backed",
@@ -93,58 +92,68 @@
         },
         "accessible": {
             "title": "Accessible",
-            "desc": "Breaking down barriers to entry for global real estate."
+            "desc": "Breaking down barriers to entry for global property ownership."
         }
     },
     "pages": {
         "strategies": {
             "title": "Strategies",
-            "intro": "Our investment strategies are designed for long-term wealth creation through carefully selected hotel properties in prime locations across Saudi Arabia.",
+            "intro": "Our partnership strategies are designed for long-term growth through carefully selected hotel properties in prime locations across Saudi Arabia.",
             "comingSoonTitle": "Coming Soon",
-            "comingSoonDesc": "We're working on detailed information about our investment strategies. Join our waitlist to be the first to know when we launch."
+            "comingSoonDesc": "We're working on detailed information about our partnership strategies. Join us to be the first to know when we launch."
         },
         "philosophy": {
             "title": "Philosophy",
             "faith": {
-                "title": "🕌 Faith-Driven Investments",
-                "desc": "All our investment structures and hotel operations strictly adhere to Islamic finance principles. We believe in ethical investing that aligns with your values."
+                "title": "🕌 Faith-Driven Partnerships",
+                "desc": "All our partnership structures and hotel operations strictly adhere to Islamic finance principles. We believe in ethical collaboration that aligns with your values."
             },
             "asset": {
                 "title": "🛡️ Asset-Backed Security",
-                "desc": "Every investment is backed by real, tangible hotel assets. No speculation, no derivatives — just real property generating real returns."
+                "desc": "Every partnership is backed by real, tangible hotel assets. No speculation — just real property generating real returns."
             },
             "accessible": {
                 "title": "🌐 Global Accessibility",
-                "desc": "We're breaking down barriers to premium real estate investment, making it accessible to investors worldwide regardless of their location."
+                "desc": "We're breaking down barriers to premium property ownership, making it accessible to participants worldwide."
             }
         },
         "about": {
             "title": "About Nomadian",
-            "story1": "When we looked at the hospitality investment landscape in Saudi Arabia, we saw an industry ripe for transformation. Traditional hotel investments required massive capital, complex legal structures, and were accessible only to the ultra-wealthy.",
+            "story1": "When we looked at the hospitality landscape in Saudi Arabia, we saw an industry ripe for transformation. Traditional hotel ownership required massive capital, complex legal structures, and was accessible only to the ultra-wealthy.",
             "story2": "We knew there had to be a better way.",
-            "story3": "In 2024, Nomadian was born from a simple belief: premium hospitality investments should be accessible to everyone. By leveraging technology and innovative ownership structures, we've created a platform that democratizes access to Saudi Arabia's booming tourism sector — aligned with Vision 2030's transformative goals.",
-            "story4": "Nomadian was built by investors, for investors. We're proud to use our own platform and to help others participate in the future of hospitality — where everyone can own a piece of the kingdom's most valuable properties.",
+            "story3": "In 2024, Nomadian was born from a simple belief: premium hospitality partnerships should be accessible to everyone. By leveraging technology and innovative ownership structures, we've created a platform that opens access to Saudi Arabia's booming tourism sector — aligned with Vision 2030's transformative goals.",
+            "story4": "Nomadian was built by practitioners, for participants. We're proud to use our own platform and to help others participate in the future of hospitality — where everyone can own a piece of the kingdom's most valuable properties.",
             "teamPhotoPlaceholder": "Team photo coming soon",
             "visionLabel": "Our Vision",
-            "visionText": "To become the leading platform for Shariah-compliant hospitality investments, enabling investors worldwide to participate in Saudi Arabia's extraordinary growth story.",
+            "visionText": "To become the leading platform for Shariah-compliant hospitality projects, enabling participants worldwide to participate in Saudi Arabia's extraordinary growth story.",
             "missionLabel": "Our Mission",
-            "missionText": "Nomadian bridges the gap between premium hotel real estate and everyday investors. Through our unique and transparent platform, we help individuals build wealth through carefully vetted hospitality assets that generate consistent returns.",
+            "missionText": "Nomadian bridges the gap between premium hotel properties and everyday participants. Through our unique and transparent platform, we help individuals grow together through carefully vetted hospitality assets.",
+            "teamTitle": "Meet the Team",
+            "team": [
+                {
+                    "name": "Rizary",
+                    "role": "Chief Technology Officer",
+                    "photo": "/images/team/rizary.jpg",
+                    "twitter": "https://x.com/rizary_",
+                    "linkedin": "https://www.linkedin.com/in/rizary/"
+                }
+            ],
             "valuesTitle": "What We Stand For",
             "values": [
                 {
                     "icon": "🕌",
                     "title": "Shariah Compliant",
-                    "desc": "All investments follow strict Islamic finance principles, vetted by our Shariah advisory board."
+                    "desc": "All partnerships follow strict Islamic finance principles, vetted by our Shariah advisory board."
                 },
                 {
                     "icon": "🔍",
                     "title": "Full Transparency",
-                    "desc": "Real-time reporting, clear ownership records, and complete visibility into your investments."
+                    "desc": "Real-time reporting, clear ownership records, and complete visibility into your assets."
                 },
                 {
                     "icon": "🤝",
-                    "title": "Aligned Interests",
-                    "desc": "We only succeed when you succeed. Our fee structure ensures our goals are always aligned."
+                    "title": "Mutual Interests",
+                    "desc": "We only succeed when you succeed. Our structure ensures our goals are always aligned."
                 }
             ]
         }
@@ -152,14 +161,12 @@
     "footer": {
         "links": {
             "home": "Home",
-            "properties": "Properties",
             "about": "About",
-            "press": "Press",
-            "shariah": "Shariah Board",
-            "legal": "Legal"
+            "privacy": "Privacy Policy",
+            "terms": "Terms and Conditions"
         },
-        "disclaimer1": "Nomadian Investment Management LLC is a registered investment adviser.",
-        "disclaimer2": "Investing involves risk, including the possible loss of principal. Past performance is no guarantee of future results.",
+        "disclaimer1": "Nomadian is a decentralized application focused on hotel assets in Saudi Arabia.",
+        "disclaimer2": "Your participation involves risk, including the possibility of loss. Past results do not guarantee future outcomes.",
         "copyright": "© 2026 Nomadian. All rights reserved.",
         "backToHome": "Back to Home"
     }

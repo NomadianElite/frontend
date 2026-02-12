@@ -10,6 +10,9 @@ const loading = ref(false)
 const joined = ref(false)
 const isDark = ref(false)
 const isMobileMenuOpen = ref(false)
+const showSurveyModal = ref(false)
+
+const SURVEY_URL = 'https://docs.google.com/forms/d/e/1FAIpQLSfWmMgTjkvRCnRp7X_NARUEjRtyJcXMVODBBlX8X8wUoPORrg/viewform?usp=header'
 
 const languages = [
   { code: 'en', label: 'English', dir: 'ltr' },
@@ -81,20 +84,15 @@ const handleJoin = async () => {
     
     if (error) {
       if (error.code === '23505') {
-        // Duplicate email - but still show success to user
+        // Duplicate email - still show success + survey to user
         joined.value = true
+        showSurveyModal.value = true
       } else {
         throw error
       }
     } else {
       joined.value = true
-      
-      // Send welcome email via Edge Function (fire and forget)
-      supabase.functions.invoke('send-welcome-email', {
-        body: { email: userEmail }
-      }).catch(err => {
-        console.warn('Welcome email failed (non-blocking):', err)
-      })
+      showSurveyModal.value = true
     }
     
     email.value = ''
@@ -276,7 +274,7 @@ onMounted(() => {
 
            <div class="flex items-center space-x-8 rtl:space-x-reverse text-sm font-medium border-t border-gray-200 dark:border-border pt-8 text-bg-primary dark:text-white">
              <div>
-                <div class="text-2xl font-serif mb-1">$1,000</div>
+                <div class="text-2xl font-serif mb-1">$50</div>
                 <div class="text-gray-500 dark:text-gray-400">{{ t('hero.yield') }}</div>
              </div>
               <div>
@@ -327,10 +325,8 @@ onMounted(() => {
                 </button>
             </div>
             
-            <div class="flex gap-8 opacity-70 grayscale">
-                 <!-- Award logos placeholders -->
-                 <div class="w-32 h-16 bg-white/10 rounded flex items-center justify-center text-center px-2 text-sm font-bold">Saudi Tourism</div>
-                 <div class="w-32 h-16 bg-white/10 rounded flex items-center justify-center text-center px-2 text-sm font-bold">Vision 2030</div>
+            <div class="mt-5 ">
+                <img src="/images/saudi-vision.png" alt="Saudi Vision 2030" class="h-48 w-auto" />
             </div>
          </div>
       </section>
@@ -344,9 +340,8 @@ onMounted(() => {
                 <!-- Nomadian Card -->
                 <div class="bg-bg-primary dark:bg-bg-card text-white p-8 md:p-10 rounded-2xl relative overflow-hidden border border-transparent dark:border-border shadow-xl">
                     <div class="relative z-10">
-                        <div class="text-sm font-medium tracking-wide uppercase text-gray-400 mb-2">{{ t('fees.nomadian.title') }}</div>
-                        <div class="text-5xl font-serif mb-8">20%</div>
-                        <div class="text-2xl font-serif mb-6">$1,000+</div>
+                        <div class="text-lg font-bold tracking-wide uppercase text-gray-400 mb-2">{{ t('fees.nomadian.title') }}</div>
+                        <div class="text-5xl font-serif text-white mb-8">10% APY</div>
                         <ul class="space-y-4 text-gray-300 mb-10">
                             <li v-for="feat in (tm('fees.nomadian.features') as string[])" :key="feat" class="flex items-center gap-3">✓ {{ feat }}</li>
                         </ul>
@@ -362,7 +357,7 @@ onMounted(() => {
                         <ul class="space-y-4 text-gray-500 dark:text-gray-400 mb-10">
                              <li v-for="feat in (tm('fees.traditional.features') as string[])" :key="feat" class="flex items-center gap-3">{{ feat }}</li>
                         </ul>
-                         <div class="text-center text-gray-400 text-sm py-3">{{ t('fees.traditional.standard') }}</div>
+
                 </div>
             </div>
          </div>
@@ -399,7 +394,7 @@ onMounted(() => {
         </div>
       </section>
 
-      <!-- Team & App Section -->
+      <!-- Team & App Section (hidden for now)
       <section class="py-20 md:py-24 px-6 bg-[#F5F2EB] dark:bg-bg-secondary transition-colors duration-300">
         <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12">
             <div>
@@ -412,6 +407,7 @@ onMounted(() => {
             </div>
         </div>
       </section>
+      -->
 
       <!-- Philosophy Section -->
       <section class="py-20 md:py-24 px-6 max-w-7xl mx-auto dark:text-white">
@@ -450,11 +446,9 @@ onMounted(() => {
              <div class="font-bold text-2xl mb-8 md:mb-0">Nomadian</div>
              <div class="flex flex-wrap gap-8 text-sm text-gray-400">
                 <a href="#" class="hover:text-white transition-colors">{{ t('footer.links.home') }}</a>
-                <a href="#" class="hover:text-white transition-colors">{{ t('footer.links.properties') }}</a>
-                <a href="#" class="hover:text-white transition-colors">{{ t('footer.links.about') }}</a>
-                <a href="#" class="hover:text-white transition-colors">{{ t('footer.links.press') }}</a>
-                <a href="#" class="hover:text-white transition-colors">{{ t('footer.links.shariah') }}</a>
-                <a href="#" class="hover:text-white transition-colors">{{ t('footer.links.legal') }}</a>
+                <RouterLink to="/about" class="hover:text-white transition-colors">{{ t('footer.links.about') }}</RouterLink>
+                <a href="#" class="hover:text-white transition-colors">{{ t('footer.links.privacy') }}</a>
+                <a href="#" class="hover:text-white transition-colors">{{ t('footer.links.terms') }}</a>
              </div>
         </div>
         
@@ -476,4 +470,35 @@ onMounted(() => {
       </div>
     </footer>
   </div>
+
+    <!-- Survey Modal -->
+    <Teleport to="body">
+      <Transition name="fade">
+        <div v-if="showSurveyModal" class="fixed inset-0 z-[200] flex items-center justify-center p-6">
+          <div class="absolute inset-0 bg-black/60 backdrop-blur-sm" @click="showSurveyModal = false"></div>
+          <div class="relative bg-white dark:bg-bg-card rounded-2xl p-8 max-w-md w-full shadow-2xl border border-gray-200 dark:border-border">
+            <button @click="showSurveyModal = false" class="absolute top-4 right-4 rtl:right-auto rtl:left-4 text-gray-400 hover:text-gray-600 dark:hover:text-white transition-colors">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+            </button>
+            
+            <div class="text-center">
+              <div class="text-4xl mb-4">🎉</div>
+              <h3 class="text-xl font-bold text-bg-primary dark:text-white mb-2">You're In!</h3>
+              <p class="text-gray-600 dark:text-gray-400 mb-6">Thank you for joining our early access list. Help us build the perfect platform for you by completing a quick survey.</p>
+              <a 
+                :href="SURVEY_URL" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                class="block w-full bg-bg-primary dark:bg-white text-white dark:text-bg-primary py-3 rounded-lg font-medium hover:bg-black/90 dark:hover:bg-gray-200 transition-colors text-center mb-3"
+              >
+                Take the Survey →
+              </a>
+              <button @click="showSurveyModal = false" class="text-sm text-gray-400 hover:text-gray-600 dark:hover:text-gray-300 transition-colors">
+                Maybe later
+              </button>
+            </div>
+          </div>
+        </div>
+      </Transition>
+    </Teleport>
 </template>
