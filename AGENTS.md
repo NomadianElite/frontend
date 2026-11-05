@@ -24,7 +24,7 @@ Landing page Nomadian (nomadianelite.com). Vue 3 + TypeScript + Vite, Tailwind 3
 ## Running and verifying
 
 - Verifikasi dengan `bun run build` (`vue-tsc -b` + `vite build`); belum ada test.
-- Jangan pakai `just qa`, `just typecheck`, atau `just lint` — gagal: script `typecheck` tidak ada di `package.json`, eslint belum terpasang maupun dikonfigurasi.
+- Jangan pakai `just qa` atau `just lint` — gagal karena eslint belum terpasang maupun dikonfigurasi; untuk type-check saja pakai `just typecheck` (`vue-tsc -b`).
 - Edit `vite.config.ts`, bukan `vite.config.js`/`vite.config.d.ts` — keduanya hasil emit `vue-tsc -b`, dan Vite memuat `.js` duluan; jalankan `bun run build` sebelum `bun run dev` agar perubahan config berlaku.
 
 ## Conventions that differ from defaults
