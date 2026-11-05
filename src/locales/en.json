@@ -7,92 +7,93 @@
         "getStarted": "Get Started"
     },
     "hero": {
-        "title": "Participate in Premium Saudi Hotel Business",
+        "title": "Your Trusted Umrah & Hajj Ecosystem. Shariah-Compliant, Powered by Blockchain.",
         "emailPlaceholder": "Enter your email...",
-        "joinWaitlist": "Get Early Access",
-        "joinedMessage": "You're in! We'll notify you when we launch.",
-        "yield": "Min. Contribution",
-        "managed": "Shariah Compliant"
+        "joinWaitlist": "Log In",
+        "joinedMessage": "Welcome back.",
+        "yield": "Start From",
+        "managed": "Professionally Managed"
     },
     "services": {
-        "title": "Why participate in Nomadian projects?",
+        "title": "Why Choose Us?",
         "items": [
             {
-                "title": "Profit Sharing Model",
-                "desc": "Earn your share from every hotel room project you participate in, which will be rented out."
+                "title": "Global Market",
+                "desc": "Providing hotel procurement and management services for the Umrah and Hajj market on a global scale."
             },
             {
-                "title": "Shariah Compliant",
-                "desc": "All our partnership structures and hotel operations strictly adhere to Islamic finance principles."
+                "title": "Real Projects",
+                "desc": "Executing Umrah and Hajj service procurement projects backed by real assets."
             },
             {
-                "title": "Hassle-Free Management",
-                "desc": "Simply participate in the hotel projects we offer and receive profit sharing without too much worries on management side."
+                "title": "Shariah Principles",
+                "desc": "Coordinating procurement, management, and monetization of projects through separate entity structures in accordance with Shariah principles."
             },
             {
-                "title": "Prime Locations",
-                "desc": "Focusing on high-demand areas in Makkah and Madinah for maximum occupancy."
+                "title": "Blockchain Technology",
+                "desc": "Implementing secure, transparent, and professional documentation, reporting, and governance systems using blockchain technology."
             }
         ]
     },
     "awards": {
-        "title": "Real hotel projects,\nreal returns",
-        "subtitle": "We're curating premium hotel projects in Makkah and Madinah. Be among the first to participate when we go live.",
-        "cta": "Coming Soon"
+        "title": "Umrah & Hajj Service Infrastructure",
+        "subtitle": "Building a more efficient, transparent, and trusted Umrah & Hajj service ecosystem powered by technology and Shariah principles.",
+        "cta": "Learn More"
     },
     "fees": {
-        "title": "Transparent structures aligned with our mutual success",
+        "title": "Fair & Transparent Profit Distribution",
         "nomadian": {
-            "title": "NOMADIAN",
+            "title": "NOMADIAN ELITE",
             "features": [
-                "Maximum Returns",
-                "$50 Minimum Participation",
-                "Free from Management Burden"
+                "On-Chain Profit Distribution",
+                "Multisig Treasury Security",
+                "Real-Time Blockchain Tracking"
             ],
             "cta": "Get Started"
         },
         "traditional": {
-            "title": "TRADITIONAL REAL ESTATE",
+            "title": "TRADITIONAL SYSTEM",
             "features": [
-                "High Capital Requirement",
-                "Complex Legal Processes",
-                "Maintenance Headaches"
-            ]
+                "Opaque Fund Management",
+                "No Verifiable Audit Trail",
+                "Manual Reporting Delays"
+            ],
+            "standard": "Legacy Standard"
         }
     },
     "caseStudy": {
-        "title": "We help participants diversify their portfolio into high-yield real assets",
-        "label": "CASE STUDY",
+        "title": "Turning Industry Challenges into Trusted Solutions",
+        "label": "LANDSCAPE",
         "challenge": {
-            "title": "The Challenge",
-            "desc": "Finding reliable, Shariah-compliant property partnerships accessible to non-residents."
+            "title": "Industry Challenge",
+            "desc": "Fragmented Umrah & Hajj service procurement creates price volatility, lack of transparency, and uncertainty for pilgrims and travel agencies."
         },
         "solution": {
-            "title": "The Solution",
-            "desc": "Profit-sharing partnership in hotel room leases at high-traffic pilgrimage sites."
+            "title": "Our Solution",
+            "desc": "Project-based management of real assets like hotels, transportation, and facilities, with blockchain-powered fund transparency."
         },
         "outcome": {
-            "title": "The Outcome",
-            "desc": "Consistent rental yield and asset appreciation without management overhead."
+            "title": "The Benefit",
+            "desc": "Efficient service delivery, transparent fund management, and fair Shariah-compliant profit distribution for all stakeholders."
         }
     },
     "team": {
-        "experts": "Experts from Hospitality & Web3 to\nmanage our shared assets",
-        "app": "Our beautifully simple app\nlets you track your returns on the go"
+        "experts": "Experts from Umrah Services & Web3\nmanaging our ecosystem professionally",
+        "app": "Our transparent platform\nlets you track every project in real time"
     },
     "philosophy": {
-        "title": "Our Thinking",
+        "title": "How We Work",
         "faith": {
-            "title": "Faith-Driven",
-            "desc": "Projects that align with your values and ethical standards."
+            "title": "Shariah-Compliant Project Lifecycle",
+            "desc": "Every project follows a clear, structured lifecycle: from funding to Murabahah contract execution to profit distribution. Your participation tokens cannot be traded or speculated on, ensuring your contribution represents real service procurement."
         },
         "asset": {
-            "title": "Asset-Backed",
-            "desc": "Real world assets with tangible value and utility."
+            "title": "Stable & Secure Fund Management",
+            "desc": "All transactions use dollar-pegged stablecoins, so there's no price volatility. Project pricing is fixed and transparent. Funds are secured in treasury wallets requiring multiple authorized signatures for any withdrawal."
         },
         "accessible": {
-            "title": "Accessible",
-            "desc": "Breaking down barriers to entry for global property ownership."
+            "title": "Full Transparency & Verification",
+            "desc": "Every participation record, fund movement, and project status change is permanently recorded on the blockchain. Procurement documents are digitally verified for authenticity. You only need stablecoins. We handle everything else."
         }
     },
     "pages": {
@@ -104,68 +105,104 @@
         },
         "philosophy": {
             "title": "Philosophy",
+            "intro": "We built Nomadian Elite on a simple conviction: Umrah & Hajj service management must be transparent, verifiable, and Shariah-compliant at every layer, from the technology to the user experience.",
             "faith": {
-                "title": "🕌 Faith-Driven Partnerships",
-                "desc": "All our partnership structures and hotel operations strictly adhere to Islamic finance principles. We believe in ethical collaboration that aligns with your values."
+                "title": "Shariah-Compliant Project Lifecycle",
+                "desc": "Our platform enforces a structured project lifecycle: from active funding, to Murabahah contract execution, to profit distribution, and finally project completion. Each participation token cannot be traded or speculated on. It represents genuine involvement in real service procurement (hotels, transport, facilities), not a speculative instrument. All profit distribution follows Musharakah/Mudharabah principles with fixed pricing and zero price volatility."
             },
             "asset": {
-                "title": "🛡️ Asset-Backed Security",
-                "desc": "Every partnership is backed by real, tangible hotel assets. No speculation — just real property generating real returns."
+                "title": "Stable Treasury & Multi-Signature Security",
+                "desc": "All fund flows use dollar-pegged stablecoins, eliminating price volatility entirely. Project treasuries are secured through multi-signature wallets, requiring multiple authorized team members to approve any withdrawal. Every investment creates a tamper-proof record on the blockchain linking you, the project, and the exact amount, verifiable by anyone, anytime. Procurement documents are digitally verified on the blockchain, ensuring document authenticity without exposing sensitive data."
             },
             "accessible": {
-                "title": "🌐 Global Accessibility",
-                "desc": "We're breaking down barriers to premium property ownership, making it accessible to participants worldwide."
+                "title": "Effortless Digital Experience",
+                "desc": "We designed the platform so you never need to understand blockchain complexity. We handle all the technical details behind the scenes. The dashboard provides real-time project tracking, portfolio valuation, and transparent reporting powered by live blockchain data. Multi-language support (English, Bahasa Indonesia, Arabic) ensures accessibility for our global community of pilgrims, travel agencies, and service providers."
             }
         },
         "about": {
             "title": "About Nomadian",
-            "story1": "When we looked at the hospitality landscape in Saudi Arabia, we saw an industry ripe for transformation. Traditional hotel ownership required massive capital, complex legal structures, and was accessible only to the ultra-wealthy.",
-            "story2": "We knew there had to be a better way.",
-            "story3": "In 2024, Nomadian was born from a simple belief: premium hospitality partnerships should be accessible to everyone. By leveraging technology and innovative ownership structures, we've created a platform that opens access to Saudi Arabia's booming tourism sector — aligned with Vision 2030's transformative goals.",
-            "story4": "Nomadian was built by practitioners, for participants. We're proud to use our own platform and to help others participate in the future of hospitality — where everyone can own a piece of the kingdom's most valuable properties.",
+            "story1": "When we looked at the Umrah & Hajj service landscape in Saudi Arabia, we saw an industry in need of transformation. Traditional service procurement was fragmented, opaque, and lacked the transparency that pilgrims and travel agencies deserved.",
+            "story2": "We knew there had to a better way.",
+            "story3": "In 2024, Nomadian Elite was born from a simple belief: Umrah & Hajj service management should be efficient, transparent, and principled. By leveraging blockchain technology and responsible corporate governance, we've created a platform that connects pilgrims, travel agencies, and service providers through a project-based model, upholding Shariah principles every step of the way.",
+            "story4": "Nomadian Elite was built by practitioners, for participants. We're proud to manage real procurement projects covering hotels, transportation, and supporting facilities in Saudi Arabia, providing transparent and measurable information through blockchain-powered fund management.",
             "teamPhotoPlaceholder": "Team photo coming soon",
             "visionLabel": "Our Vision",
-            "visionText": "To become the leading platform for Shariah-compliant hospitality projects, enabling participants worldwide to participate in Saudi Arabia's extraordinary growth story.",
+            "visionText": "To be the leading transparent and trusted manager of the Umrah & Hajj service ecosystem, setting the benchmark for Shariah-compliant service management.",
             "missionLabel": "Our Mission",
-            "missionText": "Nomadian bridges the gap between premium hotel properties and everyday participants. Through our unique and transparent platform, we help individuals grow together through carefully vetted hospitality assets.",
+            "missionText": "Nomadian Elite connects pilgrims, travel agencies, and service providers through project-based management of real assets including hotels, transportation, and supporting facilities. Through our transparent fund management platform powered by blockchain, we provide measurable and accountable information to all stakeholders.",
             "teamTitle": "Meet the Team",
             "team": [
                 {
+                    "name": "Feri",
+                    "role": "Chief Executive Officer",
+                    "photo": "/images/team/photo_feri.png",
+                    "twitter": "",
+                    "linkedin": ""
+                },
+                {
+                    "name": "Dori",
+                    "role": "Chief Operating Officer",
+                    "photo": "/images/team/photo_dori.png",
+                    "twitter": "",
+                    "linkedin": ""
+                },
+                {
                     "name": "Rizary",
                     "role": "Chief Technology Officer",
-                    "photo": "/images/team/rizary.jpg",
+                    "photo": "/images/team/photo_rizary.png",
                     "twitter": "https://x.com/rizary_",
                     "linkedin": "https://www.linkedin.com/in/rizary/"
+                },
+                {
+                    "name": "Giorgio",
+                    "role": "Chief Marketing Officer",
+                    "photo": "/images/team/photo_gio.png",
+                    "twitter": "",
+                    "linkedin": ""
                 }
             ],
-            "valuesTitle": "What We Stand For",
+            "valuesTitle": "Our Core Values",
             "values": [
                 {
-                    "icon": "🕌",
-                    "title": "Shariah Compliant",
-                    "desc": "All partnerships follow strict Islamic finance principles, vetted by our Shariah advisory board."
+                    "title": "For Hotel Owners",
+                    "desc": "A strategic partner in Umrah & Hajj service procurement and distribution, focused on medium and long-term business growth.",
+                    "points": [
+                        "Access to a more structured Umrah and Hajj market",
+                        "More professional allotment contract opportunities"
+                    ]
                 },
                 {
-                    "icon": "🔍",
-                    "title": "Full Transparency",
-                    "desc": "Real-time reporting, clear ownership records, and complete visibility into your assets."
+                    "title": "For Participants",
+                    "desc": "Opportunity to participate in real service projects with clear business objectives and structured transaction flows.",
+                    "points": [
+                        "Involvement in procurement and service projects",
+                        "Well-documented project structures",
+                        "Transparent fund usage and project progress",
+                        "Shariah-compliant approach with Murabahah contracts at 10% margin of project value"
+                    ]
                 },
                 {
-                    "icon": "🤝",
-                    "title": "Mutual Interests",
-                    "desc": "We only succeed when you succeed. Our structure ensures our goals are always aligned."
+                    "title": "For End Users",
+                    "desc": "Guaranteed efficient and secure hotel procurement and services for end users.",
+                    "points": [
+                        "Access to more structured Umrah and Hajj services",
+                        "Competitive service pricing",
+                        "Opportunity to become a priority partner"
+                    ]
                 }
             ]
         }
     },
     "footer": {
+        "navTitle": "Navigation",
+        "legalTitle": "Legal",
         "links": {
             "home": "Home",
             "about": "About",
             "privacy": "Privacy Policy",
             "terms": "Terms and Conditions"
         },
-        "disclaimer1": "Nomadian is a decentralized application focused on hotel assets in Saudi Arabia.",
+        "disclaimer1": "Nomadian Elite is a blockchain-powered platform for managing Umrah & Hajj service ecosystem procurement projects in Saudi Arabia.",
         "disclaimer2": "Your participation involves risk, including the possibility of loss. Past results do not guarantee future outcomes.",
         "copyright": "© 2026 Nomadian. All rights reserved.",
         "backToHome": "Back to Home"

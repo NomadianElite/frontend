@@ -7,93 +7,93 @@
         "getStarted": "Mulai"
     },
     "hero": {
-        "title": "Ikut Berpartisipasi di Bisnis Hotel Premium Arab Saudi",
+        "title": "Ekosistem Umrah & Haji Terpercaya. Sesuai Syariah, Didukung Blockchain.",
         "emailPlaceholder": "Email kamu...",
-        "joinWaitlist": "Gabung Sekarang",
-        "joinedMessage": "Kamu sudah terdaftar! Kami akan kabari saat launching.",
-        "yield": "Mulai dari",
-        "managed": "Sesuai Syariah"
+        "joinWaitlist": "Masuk",
+        "joinedMessage": "Selamat datang kembali.",
+        "yield": "Mulai Dari",
+        "managed": "Dikelola Profesional"
     },
     "services": {
-        "title": "Kenapa berpartisipasi di proyek Nomadian?",
+        "title": "Kenapa Memilih Kami?",
         "items": [
             {
-                "title": "Bagi Hasil yang Fair",
-                "desc": "Dapat bagian dari setiap partisipasi kamu di proyek kamar hotel yang nantinya disewakan."
+                "title": "Market Global",
+                "desc": "Memberikan pelayanan pengadaan dan pengelolaan hotel untuk kebutuhan pasar Umroh dan Haji bagi pasar global."
             },
             {
-                "title": "100% Sesuai Syariah",
-                "desc": "Semua struktur dan operasional hotel kami mengikuti prinsip keuangan Islam."
+                "title": "Proyek Riil",
+                "desc": "Melaksanakan proyek pengadaan layanan Umroh dan Haji berbasis aset riil."
             },
             {
-                "title": "Tanpa Ribet",
-                "desc": "Cukup berpartisipasi di proyek hotel yang kami tawarkan dan terima bagi hasil tanpa terlalu pusing soal manajemen."
+                "title": "Prinsip Syariah",
+                "desc": "Melaksanakan koordinasi pengadaan, pengelolaan dan monetisasi proyek melalui struktur entitas yang terpisah sesuai prinsip syariah."
             },
             {
-                "title": "Lokasi Prime",
-                "desc": "Fokus di area high-demand: Makkah dan Madinah untuk occupancy maksimal."
+                "title": "Teknologi Blockchain",
+                "desc": "Menerapkan sistem dokumentasi, pelaporan, dan tata kelola yang aman, transparan dan profesional menggunakan teknologi blockchain."
             }
         ]
     },
     "awards": {
-        "title": "Proyek hotel nyata,\nhasil nyata",
-        "subtitle": "Kami sedang menyiapkan proyek hotel premium di Makkah dan Madinah. Jadilah yang pertama berpartisipasi saat kami live.",
-        "cta": "Coming Soon"
+        "title": "Infrastruktur Layanan Umrah & Haji",
+        "subtitle": "Membangun ekosistem layanan Umrah & Haji yang lebih efisien, transparan, dan terpercaya, didukung teknologi dan prinsip Syariah.",
+        "cta": "Pelajari Lebih Lanjut"
     },
     "fees": {
-        "title": "Struktur yang transparan, sejalan dengan kesuksesan bersama",
+        "title": "Distribusi Profit yang Adil & Transparan",
         "nomadian": {
-            "title": "NOMADIAN",
+            "title": "NOMADIAN ELITE",
             "features": [
-                "Keuntungan maksimal",
-                "Partisipasi Mulai $50",
-                "Bebas Urusan Manajemen"
+                "Distribusi Hasil On-Chain",
+                "Keamanan Treasury Multisig",
+                "Pelacakan Blockchain Real-Time"
             ],
             "cta": "Mulai Sekarang"
         },
         "traditional": {
-            "title": "CARA TRADISIONAL",
+            "title": "SISTEM TRADISIONAL",
             "features": [
-                "Modal Besar",
-                "Proses Hukum Rumit",
-                "Pusing Maintenance"
+                "Pengelolaan Dana Tidak Transparan",
+                "Tanpa Jejak Audit Terverifikasi",
+                "Keterlambatan Pelaporan Manual"
             ],
             "standard": "Standar Lama"
         }
     },
     "caseStudy": {
-        "title": "Kami bantu partisipan diversifikasi portofolio ke aset nyata dengan hasil tinggi",
-        "label": "CASE STUDY",
+        "title": "Mengubah Tantangan Industri Menjadi Solusi Terpercaya",
+        "label": "LANDSCAPE",
         "challenge": {
-            "title": "Tantangan",
-            "desc": "Cari peluang properti yang reliable, Syariah-compliant, dan bisa diakses dari mana aja."
+            "title": "Tantangan Industri",
+            "desc": "Fragmentasi pengadaan layanan Umrah & Haji menciptakan volatilitas harga, kurangnya transparansi, dan ketidakpastian bagi jamaah dan biro perjalanan."
         },
         "solution": {
-            "title": "Solusi",
-            "desc": "Fractional ownership kamar hotel di lokasi ziarah dengan traffic tinggi."
+            "title": "Solusi Kami",
+            "desc": "Pengelolaan berbasis proyek atas aset riil seperti hotel, transportasi, dan fasilitas, dengan transparansi dana berbasis blockchain."
         },
         "outcome": {
-            "title": "Hasil",
-            "desc": "Rental yield konsisten plus asset appreciation, tanpa pusing urusan operasional."
+            "title": "Manfaat",
+            "desc": "Pelayanan yang efisien, pengelolaan dana transparan, dan distribusi hasil yang adil sesuai Syariah bagi semua pemangku kepentingan."
         }
     },
     "team": {
-        "experts": "Expert dari Hospitality & Web3\nsiap kelola aset bersama",
-        "app": "App yang simple dan clean\nbuat track hasil kamu kapan aja"
+        "experts": "Expert dari Layanan Umrah & Web3\nmengelola ekosistem secara profesional",
+        "app": "Platform transparan kami\nbuat pantau setiap proyek secara real time"
     },
     "philosophy": {
-        "title": "Cara Pikir Kami",
+        "title": "Cara Kami Bekerja",
         "faith": {
-            "title": "Faith-First",
-            "desc": "Kolaborasi yang sejalan dengan nilai dan standar etika kamu."
+            "title": "Siklus Proyek Sesuai Syariah",
+            "desc": "Setiap proyek mengikuti siklus yang jelas dan terstruktur: dari pendanaan hingga eksekusi kontrak Murabahah hingga distribusi hasil. Token partisipasi Anda tidak dapat diperdagangkan atau dispekulasikan, memastikan kontribusi Anda mewakili pengadaan layanan nyata."
         },
         "asset": {
-            "title": "Asset-Backed",
-            "desc": "Real world asset dengan value dan utilitas nyata."
+            "title": "Pengelolaan Dana Stabil & Aman",
+            "desc": "Semua transaksi menggunakan stablecoin yang nilainya setara dolar, tanpa volatilitas harga. Harga proyek tetap dan transparan. Dana diamankan di wallet treasury yang membutuhkan beberapa tanda tangan resmi untuk setiap penarikan."
         },
         "accessible": {
-            "title": "Accessible",
-            "desc": "Buka akses ke properti global yang sebelumnya exclusive."
+            "title": "Transparansi & Verifikasi Penuh",
+            "desc": "Setiap catatan partisipasi, pergerakan dana, dan perubahan status proyek tercatat permanen di blockchain. Dokumen pengadaan diverifikasi secara digital untuk keasliannya. Anda hanya perlu stablecoin. Kami yang urus sisanya."
         }
     },
     "pages": {
@@ -105,68 +105,104 @@
         },
         "philosophy": {
             "title": "Filosofi",
+            "intro": "Kami membangun Nomadian Elite dengan satu keyakinan sederhana: pengelolaan layanan Umrah & Haji harus transparan, terverifikasi, dan patuh Syariah di setiap lapisan, dari teknologi hingga pengalaman pengguna.",
             "faith": {
-                "title": "🕌 Berbasis Keyakinan",
-                "desc": "Semua struktur dan operasional hotel kami mengikuti prinsip keuangan Islam. Kami percaya pada kolaborasi etis yang sejalan dengan nilai kamu."
+                "title": "Siklus Proyek Sesuai Syariah",
+                "desc": "Platform kami menerapkan siklus proyek terstruktur: dari pendanaan aktif, eksekusi kontrak Murabahah, distribusi hasil, hingga penyelesaian proyek. Setiap token partisipasi tidak dapat diperdagangkan atau dispekulasikan. Token ini merepresentasikan keterlibatan nyata dalam pengadaan layanan riil (hotel, transportasi, fasilitas), bukan instrumen spekulatif. Semua distribusi hasil mengikuti prinsip Musyarakah/Mudharabah dengan harga tetap dan tanpa volatilitas harga."
             },
             "asset": {
-                "title": "🛡️ Didukung Aset Nyata",
-                "desc": "Setiap proyek didukung oleh aset hotel yang nyata. Tanpa spekulasi — hanya properti nyata yang menghasilkan keuntungan nyata."
+                "title": "Treasury Stabil & Keamanan Multi-Tanda Tangan",
+                "desc": "Semua aliran dana menggunakan stablecoin yang nilainya setara dolar, menghilangkan volatilitas harga sepenuhnya. Treasury proyek diamankan melalui wallet multi-tanda tangan, membutuhkan persetujuan dari beberapa anggota tim resmi untuk setiap penarikan. Setiap investasi membuat catatan permanen di blockchain yang menghubungkan Anda, proyek, dan jumlah pastinya, dan dapat diverifikasi oleh siapa saja, kapan saja. Dokumen pengadaan diverifikasi secara digital di blockchain, memastikan keaslian dokumen tanpa mengekspos data sensitif."
             },
             "accessible": {
-                "title": "🌐 Akses Global",
-                "desc": "Kami membuka akses ke kepemilikan properti premium, agar bisa dijangkau oleh partisipan di seluruh dunia."
+                "title": "Pengalaman Digital yang Mudah",
+                "desc": "Kami merancang platform agar Anda tidak perlu memahami kompleksitas blockchain. Kami yang menangani semua detail teknis di balik layar. Dashboard menyediakan pelacakan proyek real-time, valuasi portofolio, dan pelaporan transparan yang didukung data blockchain langsung. Dukungan multi-bahasa (English, Bahasa Indonesia, Arabic) memastikan aksesibilitas bagi komunitas global jamaah, biro perjalanan, dan penyedia layanan kami."
             }
         },
         "about": {
             "title": "Tentang Nomadian",
-            "story1": "Waktu kami lihat landscape hospitality di Arab Saudi, kami lihat industri yang ready untuk transformasi. Traditional hotel ownership butuh modal gede, struktur legal ribet, dan cuma bisa diakses orang super kaya.",
+            "story1": "Saat kami melihat lanskap layanan Umrah & Haji di Arab Saudi, kami melihat industri yang membutuhkan transformasi. Pengadaan layanan tradisional terfragmentasi, tidak transparan, dan kurang akuntabilitas yang layak diterima jamaah dan biro perjalanan.",
             "story2": "Kami yakin ada cara yang lebih baik.",
-            "story3": "Di 2024, Nomadian lahir dari satu keyakinan: proyek hotel premium seharusnya bisa diakses oleh semua orang. Dengan memanfaatkan teknologi dan struktur kepemilikan inovatif, kami membangun platform yang membuka akses ke sektor pariwisata Arab Saudi yang sedang berkembang pesat — sejalan dengan visi transformatif Vision 2030.",
-            "story4": "Nomadian dibangun oleh praktisi, untuk partisipan. Kami bangga menggunakan platform kami sendiri dan membantu orang lain berpartisipasi di masa depan industri perhotelan — di mana semua orang bisa memiliki bagian dari properti paling bernilai.",
+            "story3": "Di 2024, Nomadian Elite lahir dari satu keyakinan: pengelolaan layanan Umrah & Haji harus efisien, transparan, dan berprinsip. Dengan memanfaatkan teknologi blockchain dan tata kelola perusahaan yang bertanggung jawab, kami membangun platform yang menghubungkan jamaah, biro perjalanan, dan penyedia layanan melalui model berbasis proyek, menjunjung prinsip Syariah di setiap langkah.",
+            "story4": "Nomadian Elite dibangun oleh praktisi, untuk partisipan. Kami bangga mengelola proyek pengadaan nyata meliputi hotel, transportasi, dan fasilitas pendukung di Arab Saudi, memberikan informasi yang transparan dan terukur melalui pengelolaan dana berbasis blockchain.",
             "teamPhotoPlaceholder": "Foto tim coming soon",
             "visionLabel": "Visi Kami",
-            "visionText": "Menjadi platform terdepan untuk proyek hotel yang sesuai syariah, memungkinkan partisipan dari seluruh dunia untuk ikut serta dalam pertumbuhan luar biasa Arab Saudi.",
+            "visionText": "Menjadi pengelola ekosistem layanan Umrah & Haji terdepan yang transparan, terpercaya, dan menjadi tolok ukur pengelolaan layanan yang berlandaskan prinsip Syariah.",
             "missionLabel": "Misi Kami",
-            "missionText": "Nomadian menjembatani kesenjangan antara properti hotel premium dan partisipan sehari-hari. Lewat platform yang unik dan transparan, kami membantu individu berkembang bersama melalui aset perhotelan yang terseleksi dengan cermat.",
+            "missionText": "Nomadian Elite menghubungkan jamaah, biro perjalanan, dan penyedia layanan Umrah & Haji melalui pengelolaan berbasis proyek atas aset nyata meliputi hotel, transportasi, dan fasilitas pendukung. Melalui platform pengelolaan dana transparan berbasis blockchain, kami memberikan informasi yang terukur dan akuntabel kepada semua pemangku kepentingan.",
             "teamTitle": "Tim Kami",
             "team": [
                 {
+                    "name": "Feri",
+                    "role": "Chief Executive Officer",
+                    "photo": "/images/team/photo_feri.png",
+                    "twitter": "",
+                    "linkedin": ""
+                },
+                {
+                    "name": "Dori",
+                    "role": "Chief Operating Officer",
+                    "photo": "/images/team/photo_dori.png",
+                    "twitter": "",
+                    "linkedin": ""
+                },
+                {
                     "name": "Rizary",
                     "role": "Chief Technology Officer",
-                    "photo": "/images/team/rizary.jpg",
+                    "photo": "/images/team/photo_rizary.png",
                     "twitter": "https://x.com/rizary_",
                     "linkedin": "https://www.linkedin.com/in/rizary/"
+                },
+                {
+                    "name": "Giorgio",
+                    "role": "Chief Marketing Officer",
+                    "photo": "/images/team/photo_gio.png",
+                    "twitter": "",
+                    "linkedin": ""
                 }
             ],
-            "valuesTitle": "Yang Kami Perjuangkan",
+            "valuesTitle": "Nilai Utama Kami",
             "values": [
                 {
-                    "icon": "🕌",
-                    "title": "Sesuai Syariah",
-                    "desc": "Semua proyek kami disesuaikan dengan prinsip-prinsip syariah."
+                    "title": "Untuk Pemilik Hotel",
+                    "desc": "Mitra strategis dalam pengadaan dan distribusi layanan Umroh & Haji yang berorientasi jangka menengah dan panjang.",
+                    "points": [
+                        "Akses ke pasar Umrah dan Haji yang lebih terstruktur",
+                        "Peluang kontrak allotment yang lebih profesional"
+                    ]
                 },
                 {
-                    "icon": "🔍",
-                    "title": "Transparansi Penuh",
-                    "desc": "Laporan secara berkala, catatan kepemilikan yang jelas, dan visibilitas penuh terhadap aset kamu."
+                    "title": "Untuk Partisipan",
+                    "desc": "Kesempatan berpartisipasi pada proyek layanan riil dengan objek usaha jelas dan alur transaksi terstruktur.",
+                    "points": [
+                        "Keterlibatan pada proyek pengadaan dan layanan",
+                        "Struktur proyek yang terdokumentasi dengan baik",
+                        "Transparansi penggunaan dana dan perkembangan proyek",
+                        "Prinsip syariah dengan akad Murabahah berupa margin 10% dari nilai proyek"
+                    ]
                 },
                 {
-                    "icon": "🤝",
-                    "title": "Kepentingan Bersama",
-                    "desc": "Kami hanya sukses kalau kamu sukses. Struktur kami memastikan tujuan kita selalu sejalan."
+                    "title": "Untuk Pengguna Akhir",
+                    "desc": "Jaminan pengadaan dan layanan hotel yang efisien dan aman untuk pengguna akhir.",
+                    "points": [
+                        "Akses layanan Umroh dan Haji yang lebih terstruktur",
+                        "Harga layanan yang kompetitif",
+                        "Kesempatan menjadi mitra prioritas"
+                    ]
                 }
             ]
         }
     },
     "footer": {
+        "navTitle": "Navigasi",
+        "legalTitle": "Legal",
         "links": {
             "home": "Home",
             "about": "Tentang",
             "privacy": "Kebijakan Privasi",
             "terms": "Syarat dan Ketentuan"
         },
-        "disclaimer1": "Nomadian adalah aplikasi terdesentralisasi yang berfokus pada aset hotel di Arab Saudi.",
+        "disclaimer1": "Nomadian Elite adalah platform berbasis blockchain untuk pengelolaan proyek pengadaan ekosistem layanan Umrah & Haji di Arab Saudi.",
         "disclaimer2": "Partisipasi anda melibatkan risiko, termasuk kemungkinan kerugian. Hasil sebelumnya tidak menjamin hasil di masa depan.",
         "copyright": "© 2026 Nomadian. All rights reserved.",
         "backToHome": "Kembali ke Home"
