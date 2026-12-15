@@ -193,7 +193,7 @@ onMounted(() => {
         <div class="max-w-7xl mx-auto">
           <h2 class="text-3xl md:text-4xl font-serif text-white mb-12 text-center">{{ t('pages.about.teamTitle') }}</h2>
           
-          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 max-w-5xl mx-auto">
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-4xl mx-auto">
             <div 
               v-for="(member, index) in (tm('pages.about.team') as any[])" 
               :key="index" 
@@ -201,7 +201,7 @@ onMounted(() => {
             >
               <!-- Photo -->
               <div class="aspect-square rounded-xl overflow-hidden bg-gray-200 dark:bg-bg-elevated mb-5">
-                <img v-if="member.photo" :src="member.photo" :alt="member.name" class="w-full h-full object-cover object-top" :style="index === 3 ? 'transform: scale(1.4); transform-origin: top center;' : ''" />
+                <img v-if="member.photo" :src="member.photo" :alt="member.name" class="w-full h-full object-cover object-top" :style="member.photo.endsWith('photo_gio.png') ?'transform: scale(1.4); transform-origin: top center;' : ''" />
                 <div v-else class="w-full h-full flex items-center justify-center text-gray-400 dark:text-gray-600">
                   <svg class="w-20 h-20" fill="currentColor" viewBox="0 0 24 24">
                     <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
