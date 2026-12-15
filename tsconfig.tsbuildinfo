@@ -1,1 +1,1 @@
-{"root":["./src/env.d.ts","./src/main.ts","./src/lib/supabase.ts","./src/App.vue","./src/pages/AboutPage.vue","./src/pages/LandingPage.vue","./src/pages/PhilosophyPage.vue","./src/pages/StrategiesPage.vue"],"version":"5.9.3"}
+{"root":["./src/env.d.ts","./src/main.ts","./src/lib/supabase.ts","./src/app.vue","./src/pages/aboutpage.vue","./src/pages/landingpage.vue","./src/pages/philosophypage.vue","./src/pages/strategiespage.vue"],"version":"5.9.3"}

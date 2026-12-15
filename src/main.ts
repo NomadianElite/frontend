@@ -6,7 +6,7 @@ import App from './App.vue'
 import AboutPage from './pages/AboutPage.vue'
 import LandingPage from './pages/LandingPage.vue'
 import PhilosophyPage from './pages/PhilosophyPage.vue'
-import StrategiesPage from './pages/StrategiesPage.vue'
+// import StrategiesPage from './pages/StrategiesPage.vue'
 import './styles/main.css'
 
 import ar from './locales/ar.json'
@@ -15,17 +15,20 @@ import id from './locales/id.json'
 
 const router = createRouter({
     history: createWebHistory(),
+    scrollBehavior() {
+        return { top: 0 }
+    },
     routes: [
         {
             path: '/',
             name: 'landing',
             component: LandingPage
         },
-        {
-            path: '/strategies',
-            name: 'strategies',
-            component: StrategiesPage
-        },
+        // {
+        //     path: '/strategies',
+        //     name: 'strategies',
+        //     component: StrategiesPage
+        // },
         {
             path: '/philosophy',
             name: 'philosophy',

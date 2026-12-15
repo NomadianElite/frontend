@@ -1,15 +1,33 @@
 <script setup lang="ts">
-import { ref, onMounted, computed } from 'vue'
+import { computed, onMounted, onUnmounted, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { RouterLink } from 'vue-router'
-import { supabase } from '@/lib/supabase'
 
 const { t, tm, locale } = useI18n()
-const email = ref('')
-const loading = ref(false)
-const joined = ref(false)
 const isDark = ref(false)
 const isMobileMenuOpen = ref(false)
+const APP_URL = 'https://app.nomadianelite.com'
+
+// Case Study Carousel
+const caseStudies = [
+  { id: 'challenge', titleKey: 'caseStudy.challenge.title', descKey: 'caseStudy.challenge.desc', image: '/images/man-facing-zamzam.png' },
+  { id: 'solution', titleKey: 'caseStudy.solution.title', descKey: 'caseStudy.solution.desc', image: '/images/kaba-shake-hand.png' },
+  { id: 'outcome', titleKey: 'caseStudy.outcome.title', descKey: 'caseStudy.outcome.desc', image: '/images/sunny-jeddah-image.png' }
+]
+const activeCaseStudyIndex = ref(0)
+let caseStudyInterval: ReturnType<typeof setInterval> | null = null
+
+const startCarousel = () => {
+    if (caseStudyInterval) clearInterval(caseStudyInterval)
+    caseStudyInterval = setInterval(() => {
+        activeCaseStudyIndex.value = (activeCaseStudyIndex.value + 1) % caseStudies.length
+    }, 5000)
+}
+
+const setActiveCaseStudy = (index: number) => {
+    activeCaseStudyIndex.value = index
+    startCarousel()
+}
 
 const languages = [
   { code: 'en', label: 'English', dir: 'ltr' },
@@ -62,50 +80,6 @@ const toggleMobileMenu = () => {
     }
 }
 
-// Early Access
-const errorMessage = ref('')
-
-const handleJoin = async () => {
-  if (!email.value) return
-  
-  loading.value = true
-  errorMessage.value = ''
-  
-  const userEmail = email.value // Store before clearing
-  
-  try {
-    // Insert email into early_access table
-    const { error } = await supabase
-      .from('early_access')
-      .insert({ email: userEmail })
-    
-    if (error) {
-      if (error.code === '23505') {
-        // Duplicate email - but still show success to user
-        joined.value = true
-      } else {
-        throw error
-      }
-    } else {
-      joined.value = true
-      
-      // Send welcome email via Edge Function (fire and forget)
-      supabase.functions.invoke('send-welcome-email', {
-        body: { email: userEmail }
-      }).catch(err => {
-        console.warn('Welcome email failed (non-blocking):', err)
-      })
-    }
-    
-    email.value = ''
-  } catch (err: any) {
-    console.error('Early access error:', err)
-    errorMessage.value = 'Something went wrong. Please try again.'
-  } finally {
-    loading.value = false
-  }
-}
-
 onMounted(() => {
   // Theme init
   const savedTheme = localStorage.getItem('theme')
@@ -126,6 +100,13 @@ onMounted(() => {
           document.documentElement.lang = savedLang
       }
   }
+
+  // Start Carousel
+  startCarousel()
+})
+
+onUnmounted(() => {
+    if (caseStudyInterval) clearInterval(caseStudyInterval)
 })
 </script>
 
@@ -164,7 +145,6 @@ onMounted(() => {
         <div class="hidden md:flex items-center gap-6">
             <div class="flex items-center space-x-8 rtl:space-x-reverse text-sm font-medium text-gray-800 dark:text-gray-200">
                 <RouterLink to="/" class="hover:text-blue-600 dark:hover:text-white transition-colors">{{ t('footer.links.home') }}</RouterLink>
-                <RouterLink to="/strategies" class="hover:text-blue-600 dark:hover:text-white transition-colors">{{ t('nav.strategies') }}</RouterLink>
                 <RouterLink to="/philosophy" class="hover:text-blue-600 dark:hover:text-white transition-colors">{{ t('nav.philosophy') }}</RouterLink>
                 <RouterLink to="/about" class="hover:text-blue-600 dark:hover:text-white transition-colors">{{ t('nav.about') }}</RouterLink>
             </div>
@@ -194,6 +174,12 @@ onMounted(() => {
                     <span v-if="isDark">☀️</span>
                     <span v-else>🌙</span>
                 </button>
+                <a
+                    :href="APP_URL"
+                    class="inline-flex items-center justify-center rounded-full bg-bg-primary px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-black/90 dark:bg-white dark:text-bg-primary dark:hover:bg-gray-200"
+                >
+                    {{ t('nav.login') }}
+                </a>
             </div>
         </div>
 
@@ -221,7 +207,6 @@ onMounted(() => {
     <div v-if="isMobileMenuOpen" class="fixed inset-0 z-40 bg-[#FDFBF7] dark:bg-bg-primary pt-24 px-6 md:hidden">
         <div class="flex flex-col space-y-6 text-xl font-medium">
              <RouterLink to="/" @click="toggleMobileMenu" class="border-b border-gray-200 dark:border-gray-800 pb-4">{{ t('footer.links.home') }}</RouterLink>
-             <RouterLink to="/strategies" @click="toggleMobileMenu" class="border-b border-gray-200 dark:border-gray-800 pb-4">{{ t('nav.strategies') }}</RouterLink>
              <RouterLink to="/philosophy" @click="toggleMobileMenu" class="border-b border-gray-200 dark:border-gray-800 pb-4">{{ t('nav.philosophy') }}</RouterLink>
              <RouterLink to="/about" @click="toggleMobileMenu" class="border-b border-gray-200 dark:border-gray-800 pb-4">{{ t('nav.about') }}</RouterLink>
              
@@ -238,45 +223,36 @@ onMounted(() => {
                         {{ lang.label }}
                      </button>
                  </div>
+                 <a
+                    :href="APP_URL"
+                    class="block w-full rounded-xl bg-bg-primary px-5 py-3 text-center text-base font-semibold text-white transition-colors dark:bg-white dark:text-bg-primary"
+                 >
+                    {{ t('nav.login') }}
+                 </a>
              </div>
         </div>
     </div>
 
     <main>
       <!-- Hero Section -->
-      <section id="waitlist" class="pt-12 md:pt-20 pb-20 md:pb-32 px-6 max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center scroll-mt-24">
+      <section class="pt-12 md:pt-20 pb-20 md:pb-32 px-6 max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center scroll-mt-24">
         <div class="order-2 md:order-1">
           <h1 class="text-4xl md:text-5xl lg:text-7xl font-serif font-medium leading-[1.1] mb-8 text-bg-primary dark:text-white">
             {{ t('hero.title') }}
           </h1>
           
           <div class="mb-12">
-             <div v-if="!joined" class="max-w-md relative">
-                <form @submit.prevent="handleJoin" class="flex flex-col sm:flex-row gap-3">
-                    <input 
-                    v-model="email"
-                    type="email" 
-                    :placeholder="t('hero.emailPlaceholder')" 
-                    class="flex-1 bg-white dark:bg-bg-card border border-gray-300 dark:border-border rounded-lg px-4 py-3 focus:outline-none focus:border-black dark:focus:border-blue-500 transition-colors text-bg-primary dark:text-white"
-                    required
-                    >
-                    <button 
-                    type="submit"
-                    :disabled="loading"
-                    class="bg-bg-primary dark:bg-white text-white dark:text-bg-primary px-6 py-3 rounded-lg font-medium hover:bg-black/90 dark:hover:bg-gray-200 transition-colors disabled:opacity-70 whitespace-nowrap"
-                    >
-                    {{ loading ? '...' : t('hero.joinWaitlist') }}
-                    </button>
-                </form>
-             </div>
-             <div v-else class="text-green-600 dark:text-green-400 font-medium py-3">
-                {{ t('hero.joinedMessage') }}
-             </div>
+             <a
+                :href="APP_URL"
+                class="inline-flex items-center justify-center rounded-lg bg-bg-primary px-8 py-3.5 text-base font-semibold text-white transition-colors hover:bg-black/90 dark:bg-white dark:text-bg-primary dark:hover:bg-gray-200"
+             >
+                {{ t('nav.login') }}
+             </a>
           </div>
 
            <div class="flex items-center space-x-8 rtl:space-x-reverse text-sm font-medium border-t border-gray-200 dark:border-border pt-8 text-bg-primary dark:text-white">
              <div>
-                <div class="text-2xl font-serif mb-1">$1,000</div>
+                <div class="text-2xl font-serif mb-1">$50</div>
                 <div class="text-gray-500 dark:text-gray-400">{{ t('hero.yield') }}</div>
              </div>
               <div>
@@ -322,15 +298,13 @@ onMounted(() => {
             <div>
                 <h2 class="text-3xl font-serif mb-4 whitespace-pre-line">{{ t('awards.title') }}</h2>
                 <p class="text-gray-400">{{ t('awards.subtitle') }}</p>
-                <button class="mt-8 bg-white text-bg-primary px-6 py-3 rounded-full font-medium hover:bg-gray-100 transition-colors">
+                <RouterLink to="/about" class="mt-8 inline-block bg-white text-bg-primary px-6 py-3 rounded-full font-medium hover:bg-gray-100 transition-colors">
                     {{ t('awards.cta') }}
-                </button>
+                </RouterLink>
             </div>
             
-            <div class="flex gap-8 opacity-70 grayscale">
-                 <!-- Award logos placeholders -->
-                 <div class="w-32 h-16 bg-white/10 rounded flex items-center justify-center text-center px-2 text-sm font-bold">Saudi Tourism</div>
-                 <div class="w-32 h-16 bg-white/10 rounded flex items-center justify-center text-center px-2 text-sm font-bold">Vision 2030</div>
+            <div class="mt-5 ">
+                <img src="/images/saudi-vision.png" alt="Saudi Vision 2030" class="h-48 w-auto" />
             </div>
          </div>
       </section>
@@ -344,13 +318,12 @@ onMounted(() => {
                 <!-- Nomadian Card -->
                 <div class="bg-bg-primary dark:bg-bg-card text-white p-8 md:p-10 rounded-2xl relative overflow-hidden border border-transparent dark:border-border shadow-xl">
                     <div class="relative z-10">
-                        <div class="text-sm font-medium tracking-wide uppercase text-gray-400 mb-2">{{ t('fees.nomadian.title') }}</div>
-                        <div class="text-5xl font-serif mb-8">20%</div>
-                        <div class="text-2xl font-serif mb-6">$1,000+</div>
+                        <div class="text-lg font-bold tracking-wide uppercase text-gray-400 mb-2">{{ t('fees.nomadian.title') }}</div>
+                        <div class="text-5xl font-serif text-white mb-8">10% APY</div>
                         <ul class="space-y-4 text-gray-300 mb-10">
                             <li v-for="feat in (tm('fees.nomadian.features') as string[])" :key="feat" class="flex items-center gap-3">✓ {{ feat }}</li>
                         </ul>
-                        <a href="#waitlist" class="block w-full bg-white text-bg-primary py-3 rounded-lg font-medium hover:bg-gray-100 transition-colors text-center">{{ t('fees.nomadian.cta') }}</a>
+                        <a :href="APP_URL" class="block w-full bg-white text-bg-primary py-3 rounded-lg font-medium hover:bg-gray-100 transition-colors text-center">{{ t('fees.nomadian.cta') }}</a>
                     </div>
                 </div>
 
@@ -362,83 +335,69 @@ onMounted(() => {
                         <ul class="space-y-4 text-gray-500 dark:text-gray-400 mb-10">
                              <li v-for="feat in (tm('fees.traditional.features') as string[])" :key="feat" class="flex items-center gap-3">{{ feat }}</li>
                         </ul>
-                         <div class="text-center text-gray-400 text-sm py-3">{{ t('fees.traditional.standard') }}</div>
+
                 </div>
             </div>
          </div>
       </section>
 
       <!-- RSU Case Study Section -->
-      <section class="py-20 md:py-24 px-6 border-t border-gray-200 dark:border-border dark:bg-bg-primary">
+      <section class="py-20 md:py-32 px-6 border-t border-gray-200 dark:border-border dark:bg-bg-primary overflow-hidden relative">
+        <div class="max-w-7xl mx-auto mb-16">
+             <div class="flex flex-col md:flex-row items-start md:items-end justify-between gap-4">
+                <h2 class="text-3xl md:text-5xl font-serif max-w-2xl text-bg-primary dark:text-white leading-tight">{{ t('caseStudy.title') }}</h2>
+                <div class="text-xl md:text-2xl font-serif text-gray-400 dark:text-gray-500">{{ t('caseStudy.label') }}</div>
+             </div>
+        </div>
+        
         <div class="max-w-7xl mx-auto">
-             <div class="flex flex-col md:flex-row items-start md:items-center justify-between mb-12 gap-4">
-                <h2 class="text-3xl font-serif max-w-2xl text-bg-primary dark:text-white">{{ t('caseStudy.title') }}</h2>
-                <div class="text-xl md:text-2xl font-serif text-gray-300 dark:text-gray-700">{{ t('caseStudy.label') }}</div>
-             </div>
-             
-             <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                <!-- Challenge -->
-                <div class="bg-white dark:bg-bg-card p-6 rounded-xl border border-gray-100 dark:border-border shadow-sm">
-                    <div class="bg-orange-50 dark:bg-orange-900/30 w-12 h-12 rounded-lg flex items-center justify-center mb-4 text-2xl">🔒</div>
-                    <h3 class="font-bold mb-2 text-bg-primary dark:text-white">{{ t('caseStudy.challenge.title') }}</h3>
-                    <p class="text-sm text-gray-600 dark:text-gray-400">{{ t('caseStudy.challenge.desc') }}</p>
+            <div class="flex flex-col md:flex-row bg-white dark:bg-bg-card md:rounded-[2rem] shadow-2xl overflow-hidden min-h-[500px]">
+                
+                <!-- Left: Image -->
+                <!-- md:w-[55%] covers a bit more than half, letting the sloped edge shape the remaining right panel -->
+                <div class="w-full md:w-[60%] relative h-[350px] md:h-auto overflow-hidden">
+                    <TransitionGroup name="fade">
+                        <template v-for="(study, index) in caseStudies" :key="study.id">
+                            <div v-show="activeCaseStudyIndex === index" 
+                                 class="absolute inset-0 bg-cover bg-center transition-transform duration-1000 transform"
+                                 :class="activeCaseStudyIndex === index ? 'scale-100' : 'scale-110'"
+                                 :style="{ backgroundImage: `url(${study.image})` }">
+                            </div>
+                        </template>
+                    </TransitionGroup>
                 </div>
-                <!-- Solution -->
-                 <div class="bg-white dark:bg-bg-card p-6 rounded-xl border border-gray-100 dark:border-border shadow-sm">
-                    <div class="bg-blue-50 dark:bg-blue-900/30 w-12 h-12 rounded-lg flex items-center justify-center mb-4 text-2xl">⚡</div>
-                    <h3 class="font-bold mb-2 text-bg-primary dark:text-white">{{ t('caseStudy.solution.title') }}</h3>
-                    <p class="text-sm text-gray-600 dark:text-gray-400">{{ t('caseStudy.solution.desc') }}</p>
-                </div>
-                <!-- Outcome -->
-                 <div class="bg-white dark:bg-bg-card p-6 rounded-xl border border-gray-100 dark:border-border shadow-sm">
-                    <div class="bg-green-50 dark:bg-green-900/30 w-12 h-12 rounded-lg flex items-center justify-center mb-4 text-2xl">📈</div>
-                    <h3 class="font-bold mb-2 text-bg-primary dark:text-white">{{ t('caseStudy.outcome.title') }}</h3>
-                    <p class="text-sm text-gray-600 dark:text-gray-400">{{ t('caseStudy.outcome.desc') }}</p>
-                </div>
-             </div>
-        </div>
-      </section>
 
-      <!-- Team & App Section -->
-      <section class="py-20 md:py-24 px-6 bg-[#F5F2EB] dark:bg-bg-secondary transition-colors duration-300">
-        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12">
-            <div>
-                 <h2 class="text-3xl font-serif mb-8 text-bg-primary dark:text-white whitespace-pre-line">{{ t('team.experts') }}</h2>
-                 <div class="aspect-[4/3] bg-gray-200 dark:bg-bg-card rounded-2xl bg-[url('https://placehold.co/800x600/e5e7eb/a3a3a3?text=Team+Photo')] bg-cover bg-center"></div>
-            </div>
-             <div>
-                 <h2 class="text-3xl font-serif mb-8 text-bg-primary dark:text-white whitespace-pre-line">{{ t('team.app') }}</h2>
-                 <div class="aspect-[4/3] bg-gray-200 dark:bg-bg-card rounded-2xl bg-[url('https://placehold.co/800x600/f3f4f6/d1d5db?text=App+Screens')] bg-cover bg-center"></div>
+                <!-- Right: Carousel Content -->
+                <!-- md:-ml-[15%] pulls the right panel leftwards to overlap the image. 
+                     clip-path cuts the left edge of the right panel at a 60-degree-like slope (polygon).
+                -->
+                <div class="w-full md:w-[55%] relative flex flex-col justify-center bg-white dark:bg-bg-card p-8 md:p-16 lg:p-24 md:-ml-[15%] text-bg-primary dark:text-white"
+                     style="clip-path: polygon(0 100%, 15% 0, 100% 0, 100% 100%);">
+                    
+                    <div class="relative z-10 w-full min-h-[16rem] md:pl-8">
+                        <TransitionGroup name="slide-up">
+                            <template v-for="(study, index) in caseStudies" :key="study.id">
+                                <div v-show="activeCaseStudyIndex === index" class="absolute inset-x-0 inset-y-0 flex flex-col justify-center">
+                                    <h3 class="text-3xl md:text-4xl font-bold mb-6 text-bg-primary dark:text-white">{{ t(study.titleKey) }}</h3>
+                                    <p class="text-lg md:text-xl text-gray-600 dark:text-gray-400 leading-relaxed font-light">{{ t(study.descKey) }}</p>
+                                </div>
+                            </template>
+                        </TransitionGroup>
+                    </div>
+
+                    <!-- Carousel Controls -->
+                    <div class="flex items-center gap-3 mt-12 relative z-10 md:pl-8">
+                        <button v-for="(_, index) in caseStudies" :key="index"
+                                @click="setActiveCaseStudy(index)"
+                                class="h-2 rounded-full transition-all duration-500 ease-out"
+                                :class="activeCaseStudyIndex === index ? 'w-16 bg-black dark:bg-white' : 'w-4 bg-gray-200 dark:bg-gray-700 hover:bg-gray-400 dark:hover:bg-gray-500'"
+                                :aria-label="`Go to slide ${index + 1}`"
+                        ></button>
+                    </div>
+                </div>
+
             </div>
         </div>
-      </section>
-
-      <!-- Philosophy Section -->
-      <section class="py-20 md:py-24 px-6 max-w-7xl mx-auto dark:text-white">
-        <h2 class="text-3xl font-serif mb-16">{{ t('philosophy.title') }}</h2>
-         <div class="grid grid-cols-1 md:grid-cols-3 gap-12 text-center md:text-left">
-            <div class="group cursor-pointer">
-                <div class="h-40 bg-gray-50 dark:bg-bg-card rounded-xl mb-6 flex items-center justify-center group-hover:bg-gray-100 dark:group-hover:bg-bg-elevated transition-colors">
-                    <div class="text-5xl grayscale opacity-50">🕌</div>
-                </div>
-                <h3 class="font-bold text-lg mb-2 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">{{ t('philosophy.faith.title') }}</h3>
-                <p class="text-gray-600 dark:text-gray-400 text-sm">{{ t('philosophy.faith.desc') }}</p>
-            </div>
-             <div class="group cursor-pointer">
-                <div class="h-40 bg-gray-50 dark:bg-bg-card rounded-xl mb-6 flex items-center justify-center group-hover:bg-gray-100 dark:group-hover:bg-bg-elevated transition-colors">
-                     <div class="text-5xl grayscale opacity-50">🛡️</div>
-                </div>
-                <h3 class="font-bold text-lg mb-2 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">{{ t('philosophy.asset.title') }}</h3>
-                <p class="text-gray-600 dark:text-gray-400 text-sm">{{ t('philosophy.asset.desc') }}</p>
-            </div>
-             <div class="group cursor-pointer">
-                <div class="h-40 bg-gray-50 dark:bg-bg-card rounded-xl mb-6 flex items-center justify-center group-hover:bg-gray-100 dark:group-hover:bg-bg-elevated transition-colors">
-                     <div class="text-5xl grayscale opacity-50">🌐</div>
-                </div>
-                <h3 class="font-bold text-lg mb-2 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">{{ t('philosophy.accessible.title') }}</h3>
-                <p class="text-gray-600 dark:text-gray-400 text-sm">{{ t('philosophy.accessible.desc') }}</p>
-            </div>
-         </div>
       </section>
 
     </main>
@@ -446,15 +405,24 @@ onMounted(() => {
     <!-- Footer -->
     <footer class="bg-bg-primary text-white py-20 px-6 dark:bg-black dark:border-t dark:border-border">
       <div class="max-w-7xl mx-auto">
-        <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-16">
-             <div class="font-bold text-2xl mb-8 md:mb-0">Nomadian</div>
-             <div class="flex flex-wrap gap-8 text-sm text-gray-400">
-                <a href="#" class="hover:text-white transition-colors">{{ t('footer.links.home') }}</a>
-                <a href="#" class="hover:text-white transition-colors">{{ t('footer.links.properties') }}</a>
-                <a href="#" class="hover:text-white transition-colors">{{ t('footer.links.about') }}</a>
-                <a href="#" class="hover:text-white transition-colors">{{ t('footer.links.press') }}</a>
-                <a href="#" class="hover:text-white transition-colors">{{ t('footer.links.shariah') }}</a>
-                <a href="#" class="hover:text-white transition-colors">{{ t('footer.links.legal') }}</a>
+        <div class="flex flex-col md:flex-row justify-between items-start mb-16 gap-12">
+             <div class="font-bold text-2xl">Nomadian Elite</div>
+             <div class="grid grid-cols-2 gap-16">
+                 <div>
+                     <h4 class="text-sm font-semibold uppercase tracking-wider text-gray-300 mb-4">{{ t('footer.navTitle') }}</h4>
+                     <div class="flex flex-col gap-3 text-sm text-gray-400">
+                         <RouterLink to="/" class="hover:text-white transition-colors">{{ t('footer.links.home') }}</RouterLink>
+                         <RouterLink to="/philosophy" class="hover:text-white transition-colors">{{ t('nav.philosophy') }}</RouterLink>
+                         <RouterLink to="/about" class="hover:text-white transition-colors">{{ t('footer.links.about') }}</RouterLink>
+                     </div>
+                 </div>
+                 <div>
+                     <h4 class="text-sm font-semibold uppercase tracking-wider text-gray-300 mb-4">{{ t('footer.legalTitle') }}</h4>
+                     <div class="flex flex-col gap-3 text-sm text-gray-400">
+                         <a href="#" class="hover:text-white transition-colors">{{ t('footer.links.privacy') }}</a>
+                         <a href="#" class="hover:text-white transition-colors">{{ t('footer.links.terms') }}</a>
+                     </div>
+                 </div>
              </div>
         </div>
         
@@ -476,4 +444,37 @@ onMounted(() => {
       </div>
     </footer>
   </div>
+
 </template>
+
+<style scoped>
+/* Responsive angle for the right panel */
+@media (max-width: 767px) {
+  /* Reset clip path for mobile so the layout stacks naturally */
+  [style*="clip-path"] {
+    clip-path: none !important;
+  }
+}
+
+.slide-up-enter-active,
+.slide-up-leave-active {
+  transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.slide-up-enter-from {
+  opacity: 0;
+  transform: translateY(30px);
+}
+.slide-up-leave-to {
+  opacity: 0;
+  transform: translateY(-30px);
+}
+
+.fade-enter-active,
+.fade-leave-active {
+  transition: opacity 1s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.fade-enter-from,
+.fade-leave-to {
+  opacity: 0;
+}
+</style>

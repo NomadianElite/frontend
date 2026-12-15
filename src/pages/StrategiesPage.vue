@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { ref, onMounted, computed } from 'vue'
+import { computed, onMounted, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { RouterLink } from 'vue-router'
 
@@ -156,5 +156,36 @@ onMounted(() => {
         </p>
       </div>
     </main>
+
+    <!-- Footer -->
+    <footer class="bg-bg-primary text-white py-20 px-6 dark:bg-black dark:border-t dark:border-border">
+      <div class="max-w-7xl mx-auto">
+        <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-16">
+             <div class="font-bold text-2xl mb-8 md:mb-0">Nomadian</div>
+             <div class="flex flex-wrap gap-8 text-sm text-gray-400">
+                <RouterLink to="/" class="hover:text-white transition-colors">{{ t('footer.links.home') }}</RouterLink>
+                <RouterLink to="/about" class="hover:text-white transition-colors">{{ t('footer.links.about') }}</RouterLink>
+                <a href="#" class="hover:text-white transition-colors">{{ t('footer.links.privacy') }}</a>
+                <a href="#" class="hover:text-white transition-colors">{{ t('footer.links.terms') }}</a>
+             </div>
+        </div>
+        
+        <div class="border-t border-gray-800 pt-12 text-xs text-gray-500 leading-relaxed text-justify">
+            <p class="mb-4">
+               {{ t('footer.disclaimer1') }}
+            </p>
+            <p>
+               {{ t('footer.disclaimer2') }}
+            </p>
+             <div class="mt-8 flex justify-between items-center">
+                <span>{{ t('footer.copyright') }}</span>
+                <div class="flex gap-4">
+                    <span>Twitter</span>
+                    <span>LinkedIn</span>
+                </div>
+             </div>
+        </div>
+      </div>
+    </footer>
   </div>
 </template>

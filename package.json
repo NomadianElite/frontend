@@ -6,8 +6,9 @@
     "scripts": {
         "dev": "vite",
         "build": "vue-tsc -b && vite build",
+        "typecheck": "vue-tsc -b",
         "preview": "vite preview",
-        "lint": "eslint src --ext .ts,.tsx,.vue",
+        "lint": "eslint src",
         "deploy": "wrangler pages deploy dist"
     },
     "dependencies": {
@@ -19,12 +20,17 @@
     },
     "devDependencies": {
         "@cloudflare/workers-types": "^4.20240925.0",
+        "@eslint/js": "^9.39.5",
         "@types/node": "^22.10.0",
         "@vitejs/plugin-vue": "^5.2.1",
         "autoprefixer": "^10.4.20",
+        "eslint": "^9.39.5",
+        "eslint-plugin-vue": "^10.12.0",
+        "globals": "^17.14.0",
         "postcss": "^8.4.49",
         "tailwindcss": "^3.4.17",
         "typescript": "^5.7.2",
+        "typescript-eslint": "^8.72.1",
         "vite": "^6.0.0",
         "vite-plugin-node-polyfills": "^0.24.0",
         "vue-tsc": "^2.2.0",

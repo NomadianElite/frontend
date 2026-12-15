@@ -62,7 +62,7 @@ push:
     bun run build
     
     echo "🚀 Deploying to production..."
-    bunx wrangler pages deploy dist --project-name=nomadian-frontend
+    bunx wrangler pages deploy dist --project-name=nomadian-frontend --branch=prod
     
     echo "✅ Production deployment complete!"
 
@@ -75,8 +75,9 @@ deploy-functions:
     bunx supabase functions deploy send-welcome-email --project-ref $SUPABASE_PROJECT_REF
 
 # Set Resend API key secret
+# Requires RESEND_API_KEY and SUPABASE_PROJECT_REF in the environment
 set-resend-secret:
-    bunx supabase secrets set RESEND_API_KEY=re_hkAi38ZW_PPvbXBaYre27wk6q2bcq8rCM --project-ref $SUPABASE_PROJECT_REF
+    bunx supabase secrets set RESEND_API_KEY="${RESEND_API_KEY:?RESEND_API_KEY not set}" --project-ref "${SUPABASE_PROJECT_REF:?SUPABASE_PROJECT_REF not set}"
 
 # Deploy Edge Function and set secrets (all-in-one)
 deploy-email:
@@ -89,11 +90,17 @@ deploy-email:
         exit 1
     fi
     
+    if [ -z "${RESEND_API_KEY:-}" ]; then
+        echo "❌ Error: RESEND_API_KEY not set"
+        echo "   Run: export RESEND_API_KEY=re_..."
+        exit 1
+    fi
+    
     echo "🚀 Deploying send-welcome-email function..."
     bunx supabase functions deploy send-welcome-email --project-ref $SUPABASE_PROJECT_REF
     
     echo "🔐 Setting RESEND_API_KEY secret..."
-    bunx supabase secrets set RESEND_API_KEY=re_hkAi38ZW_PPvbXBaYre27wk6q2bcq8rCM --project-ref $SUPABASE_PROJECT_REF
+    bunx supabase secrets set RESEND_API_KEY="$RESEND_API_KEY" --project-ref "$SUPABASE_PROJECT_REF"
     
     echo "✅ Edge function deployed and secrets configured!"
 

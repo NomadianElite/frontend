@@ -9,5 +9,10 @@ if (!supabaseUrl || !supabasePublishableKey) {
 
 export const supabase = createClient(
     supabaseUrl || '',
-    supabasePublishableKey || ''
+    supabasePublishableKey || '',
+    {
+        db: {
+            schema: 'api'
+        }
+    }
 )
