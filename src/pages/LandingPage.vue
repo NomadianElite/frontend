@@ -146,6 +146,7 @@ onUnmounted(() => {
             <div class="flex items-center space-x-8 rtl:space-x-reverse text-sm font-medium text-gray-800 dark:text-gray-200">
                 <RouterLink to="/" class="hover:text-blue-600 dark:hover:text-white transition-colors">{{ t('footer.links.home') }}</RouterLink>
                 <RouterLink to="/philosophy" class="hover:text-blue-600 dark:hover:text-white transition-colors">{{ t('nav.philosophy') }}</RouterLink>
+                <RouterLink to="/snood-ajyad" class="hover:text-blue-600 dark:hover:text-white transition-colors">{{ t('nav.hotel') }}</RouterLink>
                 <RouterLink to="/about" class="hover:text-blue-600 dark:hover:text-white transition-colors">{{ t('nav.about') }}</RouterLink>
             </div>
             
@@ -208,6 +209,7 @@ onUnmounted(() => {
         <div class="flex flex-col space-y-6 text-xl font-medium">
              <RouterLink to="/" @click="toggleMobileMenu" class="border-b border-gray-200 dark:border-gray-800 pb-4">{{ t('footer.links.home') }}</RouterLink>
              <RouterLink to="/philosophy" @click="toggleMobileMenu" class="border-b border-gray-200 dark:border-gray-800 pb-4">{{ t('nav.philosophy') }}</RouterLink>
+             <RouterLink to="/snood-ajyad" @click="toggleMobileMenu" class="border-b border-gray-200 dark:border-gray-800 pb-4">{{ t('nav.hotel') }}</RouterLink>
              <RouterLink to="/about" @click="toggleMobileMenu" class="border-b border-gray-200 dark:border-gray-800 pb-4">{{ t('nav.about') }}</RouterLink>
              
              <!-- Mobile Config -->
@@ -289,6 +291,36 @@ onUnmounted(() => {
                     </div>
                 </div>
             </div>
+        </div>
+      </section>
+
+      <!-- Our Hotel Section -->
+      <section class="py-20 md:py-28 px-6 border-t border-gray-200 dark:border-border">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+          <div class="grid grid-cols-2 gap-4">
+            <RouterLink to="/snood-ajyad" class="col-span-2 block overflow-hidden rounded-2xl">
+              <img src="/images/snood/lobby-hall.jpg" :alt="t('hotel.title')" class="w-full h-64 md:h-80 object-cover hover:scale-105 transition-transform duration-500" loading="lazy" />
+            </RouterLink>
+            <img src="/images/snood/room-double.jpg" :alt="t('pages.snood.gallery.roomDouble')" class="w-full h-36 md:h-44 object-cover rounded-2xl" loading="lazy" />
+            <img src="/images/snood/restaurant-hall.jpg" :alt="t('pages.snood.gallery.restaurantHall')" class="w-full h-36 md:h-44 object-cover rounded-2xl" loading="lazy" />
+          </div>
+
+          <div>
+            <div class="text-sm font-semibold uppercase tracking-wider text-gray-500 dark:text-gray-400 mb-4">{{ t('hotel.label') }}</div>
+            <h2 class="text-3xl md:text-4xl lg:text-5xl font-serif leading-tight mb-6 text-bg-primary dark:text-white">{{ t('hotel.title') }}</h2>
+            <p class="text-lg text-gray-600 dark:text-gray-400 leading-relaxed mb-10">{{ t('hotel.desc') }}</p>
+
+            <div class="grid grid-cols-3 gap-6 border-t border-gray-200 dark:border-border pt-8 mb-10">
+              <div v-for="(stat, index) in (tm('hotel.stats') as Array<{value: string, label: string}>)" :key="index">
+                <div class="text-2xl md:text-3xl font-serif mb-1 text-bg-primary dark:text-white">{{ stat.value }}</div>
+                <div class="text-sm text-gray-500 dark:text-gray-400">{{ stat.label }}</div>
+              </div>
+            </div>
+
+            <RouterLink to="/snood-ajyad" class="inline-flex items-center justify-center rounded-full bg-bg-primary px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-black/90 dark:bg-white dark:text-bg-primary dark:hover:bg-gray-200">
+              {{ t('hotel.cta') }}
+            </RouterLink>
+          </div>
         </div>
       </section>
 
@@ -413,6 +445,7 @@ onUnmounted(() => {
                      <div class="flex flex-col gap-3 text-sm text-gray-400">
                          <RouterLink to="/" class="hover:text-white transition-colors">{{ t('footer.links.home') }}</RouterLink>
                          <RouterLink to="/philosophy" class="hover:text-white transition-colors">{{ t('nav.philosophy') }}</RouterLink>
+                         <RouterLink to="/snood-ajyad" class="hover:text-white transition-colors">{{ t('nav.hotel') }}</RouterLink>
                          <RouterLink to="/about" class="hover:text-white transition-colors">{{ t('footer.links.about') }}</RouterLink>
                      </div>
                  </div>

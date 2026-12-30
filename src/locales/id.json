@@ -3,6 +3,7 @@
         "strategies": "Strategi",
         "philosophy": "Filosofi",
         "about": "Tentang Kami",
+        "hotel": "Hotel Kami",
         "login": "Masuk",
         "getStarted": "Mulai"
     },
@@ -77,6 +78,26 @@
             "desc": "Pelayanan yang efisien, pengelolaan dana transparan, dan distribusi hasil yang adil sesuai Syariah bagi semua pemangku kepentingan."
         }
     },
+    "hotel": {
+        "label": "PROPERTI KAMI",
+        "title": "Hotel Snood Ajyad, Makkah",
+        "desc": "Nomadian Elite telah mengakuisisi Hotel Snood Ajyad, hotel dengan 541 kamar di kawasan Ajyad, Makkah. Ini adalah aset nyata di balik layanan Umrah dan Haji yang kami kelola.",
+        "stats": [
+            {
+                "value": "541",
+                "label": "Kamar"
+            },
+            {
+                "value": "2.164",
+                "label": "Kapasitas jamaah"
+            },
+            {
+                "value": "Ajyad",
+                "label": "Makkah, Arab Saudi"
+            }
+        ],
+        "cta": "Lihat Hotel"
+    },
     "team": {
         "experts": "Expert dari Layanan Umrah & Web3\nmengelola ekosistem secara profesional",
         "app": "Platform transparan kami\nbuat pantau setiap proyek secara real time"
@@ -97,6 +118,96 @@
         }
     },
     "pages": {
+        "snood": {
+            "badge": "Diakuisisi oleh Nomadian Elite",
+            "title": "Hotel Snood Ajyad",
+            "subtitle": "Akomodasi nyaman untuk jamaah Umrah dan Haji di kawasan Ajyad, Makkah.",
+            "overviewTitle": "Tentang Hotel",
+            "overview1": "Hotel Snood Ajyad adalah hotel berizin di kawasan Ajyad, Makkah, yang dibangun untuk menampung jamaah Umrah dan Haji. Dengan 541 kamar dan kapasitas berizin 2.164 jamaah, hotel ini cukup besar untuk menerima individu, keluarga, maupun rombongan.",
+            "overview2": "Hotel ini kini menjadi bagian dari portofolio Nomadian Elite. Inilah jenis aset nyata yang menjadi dasar model kami yang berbasis proyek dan sesuai Syariah: akomodasi hotel untuk jamaah, dikelola dengan transparansi yang sama seperti setiap proyek kami.",
+            "factsTitle": "Hotel Sekilas",
+            "facts": [
+                {
+                    "label": "Jenis properti",
+                    "value": "Hotel"
+                },
+                {
+                    "label": "Kamar",
+                    "value": "541"
+                },
+                {
+                    "label": "Kapasitas jamaah",
+                    "value": "2.164"
+                },
+                {
+                    "label": "Lokasi",
+                    "value": "Ajyad, Makkah"
+                },
+                {
+                    "label": "No. Izin",
+                    "value": "15243"
+                }
+            ],
+            "highlightsTitle": "Keunggulan Snood Ajyad",
+            "highlights": [
+                {
+                    "title": "Lokasi di Ajyad",
+                    "desc": "Berada di kawasan Ajyad, Makkah, salah satu area tersibuk bagi jamaah yang beribadah di Masjidil Haram."
+                },
+                {
+                    "title": "Kapasitas Besar",
+                    "desc": "541 kamar dengan kapasitas berizin 2.164 jamaah, cocok untuk individu, keluarga, dan rombongan."
+                },
+                {
+                    "title": "Kamar Nyaman",
+                    "desc": "Kamar bersih dan tertata dengan ornamen geometris Islami, lemari pakaian, TV, teko pemanas air, dan sajadah."
+                },
+                {
+                    "title": "Restoran di Dalam Hotel",
+                    "desc": "Restoran luas di lantai 4 dengan layanan prasmanan dan banyak tempat duduk untuk tamu."
+                },
+                {
+                    "title": "Lobi Marmer & Resepsionis",
+                    "desc": "Lobi marmer yang terang dengan meja resepsionis berpetugas yang membantu tamu check-in dan menemukan arah."
+                },
+                {
+                    "title": "Pintu Masuk Ramah Akses",
+                    "desc": "Ramp berpegangan di pintu utama, serta koridor lebar dan terang dengan jalur keluar darurat yang jelas."
+                }
+            ],
+            "roomsTitle": "Kamar",
+            "roomsDesc": "Tersedia kamar dengan dua tempat tidur maupun beberapa tempat tidur untuk keluarga dan rombongan. Setiap kamar dilengkapi lemari pakaian, TV, teko pemanas air dengan gelas, telepon di samping tempat tidur, sajadah, dan kamar mandi pribadi.",
+            "diningTitle": "Restoran",
+            "diningDesc": "Restoran hotel di lantai 4 melayani tamu dengan prasmanan dan tempat duduk yang lapang, dalam interior modern dengan dinding hijau sebagai aksen.",
+            "locationTitle": "Alamat & Lokasi",
+            "addressLabel": "Alamat",
+            "address": "Jalan Ajyad, Distrik Ajyad, Makkah, Arab Saudi",
+            "locationDesc": "Ajyad adalah salah satu kawasan tersibuk di Makkah bagi para pengunjung, dengan toko dan restoran di sekitarnya. Buka peta untuk petunjuk arah.",
+            "mapCta": "Buka di Google Maps",
+            "galleryTitle": "Galeri Foto",
+            "gallery": {
+                "lobby": "Pintu masuk lobi",
+                "lobbyHall": "Lobi dengan lampu gantung kristal",
+                "reception": "Meja resepsionis",
+                "checkIn": "Check-in tamu",
+                "roomDouble": "Kamar double",
+                "roomDesk": "Kamar dengan meja dan kamar mandi",
+                "roomMulti": "Kamar dengan beberapa tempat tidur",
+                "bathroom": "Detail kamar mandi",
+                "corridor": "Koridor kamar tamu",
+                "corridorRooms": "Koridor kamar tamu",
+                "restaurantSign": "Pintu restoran, lantai 4",
+                "restaurantEntrance": "Restoran Snood",
+                "restaurantHall": "Ruang restoran",
+                "restaurantHall2": "Area tempat duduk restoran",
+                "buffet": "Area prasmanan",
+                "buffet2": "Meja prasmanan"
+            },
+            "close": "Tutup",
+            "ctaTitle": "Aset Nyata di Balik Setiap Proyek",
+            "ctaDesc": "Hotel Snood Ajyad adalah bagian dari cara Nomadian Elite menghadirkan transparansi pada layanan Umrah dan Haji. Lihat cara kerja kami.",
+            "ctaButton": "Tentang Nomadian Elite"
+        },
         "strategies": {
             "title": "Strategi",
             "intro": "Strategi kami didesain untuk long-term growth lewat properti hotel yang dipilih dengan cermat di lokasi strategis Arab Saudi.",

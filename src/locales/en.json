@@ -3,6 +3,7 @@
         "strategies": "Strategies",
         "philosophy": "Philosophy",
         "about": "About",
+        "hotel": "Our Hotel",
         "login": "Log In",
         "getStarted": "Get Started"
     },
@@ -77,6 +78,26 @@
             "desc": "Efficient service delivery, transparent fund management, and fair Shariah-compliant profit distribution for all stakeholders."
         }
     },
+    "hotel": {
+        "label": "OUR PROPERTY",
+        "title": "Snood Ajyad Hotel, Makkah",
+        "desc": "Nomadian Elite has acquired Snood Ajyad Hotel, a 541-room hotel in the Ajyad district of Makkah. It is a real asset behind the Umrah and Hajj services we manage.",
+        "stats": [
+            {
+                "value": "541",
+                "label": "Rooms"
+            },
+            {
+                "value": "2,164",
+                "label": "Pilgrim capacity"
+            },
+            {
+                "value": "Ajyad",
+                "label": "Makkah, Saudi Arabia"
+            }
+        ],
+        "cta": "Explore the Hotel"
+    },
     "team": {
         "experts": "Experts from Umrah Services & Web3\nmanaging our ecosystem professionally",
         "app": "Our transparent platform\nlets you track every project in real time"
@@ -97,6 +118,96 @@
         }
     },
     "pages": {
+        "snood": {
+            "badge": "Acquired by Nomadian Elite",
+            "title": "Snood Ajyad Hotel",
+            "subtitle": "Comfortable accommodation for Umrah and Hajj pilgrims in the Ajyad district of Makkah.",
+            "overviewTitle": "About the Hotel",
+            "overview1": "Snood Ajyad Hotel is a licensed hotel in the Ajyad district of Makkah, built to host Umrah and Hajj pilgrims. With 541 rooms and a licensed capacity of 2,164 pilgrims, it is a large property that can welcome individuals, families, and groups.",
+            "overview2": "The hotel is now part of the Nomadian Elite portfolio. It is the kind of real asset our project-based, Shariah-compliant model is built around: hotel accommodation for pilgrims, managed with the same transparency we apply to every project.",
+            "factsTitle": "Hotel at a Glance",
+            "facts": [
+                {
+                    "label": "Property type",
+                    "value": "Hotel"
+                },
+                {
+                    "label": "Rooms",
+                    "value": "541"
+                },
+                {
+                    "label": "Pilgrim capacity",
+                    "value": "2,164"
+                },
+                {
+                    "label": "Location",
+                    "value": "Ajyad, Makkah"
+                },
+                {
+                    "label": "License No.",
+                    "value": "15243"
+                }
+            ],
+            "highlightsTitle": "Why Snood Ajyad",
+            "highlights": [
+                {
+                    "title": "Ajyad Location",
+                    "desc": "Set in the Ajyad district of Makkah, one of the busiest areas for pilgrims visiting Masjid al-Haram."
+                },
+                {
+                    "title": "Large Capacity",
+                    "desc": "541 rooms and a licensed capacity of 2,164 pilgrims, suitable for individuals, families, and groups."
+                },
+                {
+                    "title": "Comfortable Rooms",
+                    "desc": "Clean, well-appointed rooms with Islamic geometric detailing, a wardrobe, a TV, a kettle, and a prayer mat."
+                },
+                {
+                    "title": "On-site Restaurant",
+                    "desc": "A spacious restaurant on the 4th floor with a buffet and plenty of seating for guests."
+                },
+                {
+                    "title": "Marble Lobby & Reception",
+                    "desc": "A bright marble lobby with a staffed reception desk to help guests check in and find their way."
+                },
+                {
+                    "title": "Accessible Entrance",
+                    "desc": "A ramp with handrails at the main entrance, and wide, well-lit corridors with marked emergency exits."
+                }
+            ],
+            "roomsTitle": "Rooms",
+            "roomsDesc": "Rooms come in double and multi-bed layouts for families and groups. Each room has a wardrobe, a TV, a kettle with cups, a bedside phone, a prayer mat, and a private bathroom.",
+            "diningTitle": "Dining",
+            "diningDesc": "The hotel restaurant on the 4th floor serves guests with a buffet and spacious seating, in a modern interior with a green feature wall.",
+            "locationTitle": "Address & Location",
+            "addressLabel": "Address",
+            "address": "Ajyad Street, Ajyad District, Makkah, Saudi Arabia",
+            "locationDesc": "Ajyad is one of the busiest districts in Makkah for visitors, with shops and restaurants nearby. Open the map for directions.",
+            "mapCta": "Open in Google Maps",
+            "galleryTitle": "Photo Gallery",
+            "gallery": {
+                "lobby": "Lobby entrance",
+                "lobbyHall": "Lobby with crystal chandelier",
+                "reception": "Reception desk",
+                "checkIn": "Guest check-in",
+                "roomDouble": "Double room",
+                "roomDesk": "Room with desk and bathroom",
+                "roomMulti": "Multi-bed room",
+                "bathroom": "Bathroom detail",
+                "corridor": "Guest room corridor",
+                "corridorRooms": "Guest room corridor",
+                "restaurantSign": "Restaurant entrance, 4th floor",
+                "restaurantEntrance": "Snood restaurant",
+                "restaurantHall": "Restaurant hall",
+                "restaurantHall2": "Restaurant seating",
+                "buffet": "Buffet area",
+                "buffet2": "Buffet counter"
+            },
+            "close": "Close",
+            "ctaTitle": "A Real Asset Behind Every Project",
+            "ctaDesc": "Snood Ajyad Hotel is part of how Nomadian Elite brings transparency to Umrah and Hajj services. See how we work.",
+            "ctaButton": "About Nomadian Elite"
+        },
         "strategies": {
             "title": "Strategies",
             "intro": "Our partnership strategies are designed for long-term growth through carefully selected hotel properties in prime locations across Saudi Arabia.",
