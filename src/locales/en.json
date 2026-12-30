@@ -81,15 +81,15 @@
     "hotel": {
         "label": "OUR PROPERTY",
         "title": "Snood Ajyad Hotel, Makkah",
-        "desc": "Nomadian Elite has acquired Snood Ajyad Hotel, a 541-room hotel in the Ajyad district of Makkah. It is a real asset behind the Umrah and Hajj services we manage.",
+        "desc": "Snood Ajyad Hotel, in the Ajyad district of Makkah, is part of the Nomadian Elite portfolio: 25 rooms (88 beds) in a real hotel for Umrah and Hajj pilgrims.",
         "stats": [
             {
-                "value": "541",
-                "label": "Rooms"
+                "value": "25",
+                "label": "Rooms in our portfolio"
             },
             {
-                "value": "2,164",
-                "label": "Pilgrim capacity"
+                "value": "88",
+                "label": "Beds"
             },
             {
                 "value": "Ajyad",
@@ -119,24 +119,28 @@
     },
     "pages": {
         "snood": {
-            "badge": "Acquired by Nomadian Elite",
+            "badge": "Part of the Nomadian Elite portfolio",
             "title": "Snood Ajyad Hotel",
             "subtitle": "Comfortable accommodation for Umrah and Hajj pilgrims in the Ajyad district of Makkah.",
             "overviewTitle": "About the Hotel",
             "overview1": "Snood Ajyad Hotel is a licensed hotel in the Ajyad district of Makkah, built to host Umrah and Hajj pilgrims. With 541 rooms and a licensed capacity of 2,164 pilgrims, it is a large property that can welcome individuals, families, and groups.",
-            "overview2": "The hotel is now part of the Nomadian Elite portfolio. It is the kind of real asset our project-based, Shariah-compliant model is built around: hotel accommodation for pilgrims, managed with the same transparency we apply to every project.",
+            "overview2": "Nomadian Elite's portfolio includes 25 rooms (88 beds) at the hotel. It is the kind of real asset our project-based, Shariah-compliant model is built around: hotel accommodation for pilgrims, managed with the same transparency we apply to every project.",
             "factsTitle": "Hotel at a Glance",
             "facts": [
+                {
+                    "label": "In our portfolio",
+                    "value": "25 rooms · 88 beds"
+                },
                 {
                     "label": "Property type",
                     "value": "Hotel"
                 },
                 {
-                    "label": "Rooms",
+                    "label": "Total rooms",
                     "value": "541"
                 },
                 {
-                    "label": "Pilgrim capacity",
+                    "label": "Total pilgrim capacity",
                     "value": "2,164"
                 },
                 {

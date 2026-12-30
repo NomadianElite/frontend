@@ -81,15 +81,15 @@
     "hotel": {
         "label": "PROPERTI KAMI",
         "title": "Hotel Snood Ajyad, Makkah",
-        "desc": "Nomadian Elite telah mengakuisisi Hotel Snood Ajyad, hotel dengan 541 kamar di kawasan Ajyad, Makkah. Ini adalah aset nyata di balik layanan Umrah dan Haji yang kami kelola.",
+        "desc": "Hotel Snood Ajyad di kawasan Ajyad, Makkah, adalah bagian dari portofolio Nomadian Elite: 25 kamar (88 tempat tidur) di hotel nyata untuk jamaah Umrah dan Haji.",
         "stats": [
             {
-                "value": "541",
-                "label": "Kamar"
+                "value": "25",
+                "label": "Kamar di portofolio kami"
             },
             {
-                "value": "2.164",
-                "label": "Kapasitas jamaah"
+                "value": "88",
+                "label": "Tempat tidur"
             },
             {
                 "value": "Ajyad",
@@ -119,24 +119,28 @@
     },
     "pages": {
         "snood": {
-            "badge": "Diakuisisi oleh Nomadian Elite",
+            "badge": "Bagian dari portofolio Nomadian Elite",
             "title": "Hotel Snood Ajyad",
             "subtitle": "Akomodasi nyaman untuk jamaah Umrah dan Haji di kawasan Ajyad, Makkah.",
             "overviewTitle": "Tentang Hotel",
             "overview1": "Hotel Snood Ajyad adalah hotel berizin di kawasan Ajyad, Makkah, yang dibangun untuk menampung jamaah Umrah dan Haji. Dengan 541 kamar dan kapasitas berizin 2.164 jamaah, hotel ini cukup besar untuk menerima individu, keluarga, maupun rombongan.",
-            "overview2": "Hotel ini kini menjadi bagian dari portofolio Nomadian Elite. Inilah jenis aset nyata yang menjadi dasar model kami yang berbasis proyek dan sesuai Syariah: akomodasi hotel untuk jamaah, dikelola dengan transparansi yang sama seperti setiap proyek kami.",
+            "overview2": "Portofolio Nomadian Elite mencakup 25 kamar (88 tempat tidur) di hotel ini. Inilah jenis aset nyata yang menjadi dasar model kami yang berbasis proyek dan sesuai Syariah: akomodasi hotel untuk jamaah, dikelola dengan transparansi yang sama seperti setiap proyek kami.",
             "factsTitle": "Hotel Sekilas",
             "facts": [
+                {
+                    "label": "Di portofolio kami",
+                    "value": "25 kamar · 88 tempat tidur"
+                },
                 {
                     "label": "Jenis properti",
                     "value": "Hotel"
                 },
                 {
-                    "label": "Kamar",
+                    "label": "Total kamar",
                     "value": "541"
                 },
                 {
-                    "label": "Kapasitas jamaah",
+                    "label": "Total kapasitas jamaah",
                     "value": "2.164"
                 },
                 {
