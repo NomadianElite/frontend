@@ -6,6 +6,7 @@ import App from './App.vue'
 import AboutPage from './pages/AboutPage.vue'
 import LandingPage from './pages/LandingPage.vue'
 import PhilosophyPage from './pages/PhilosophyPage.vue'
+import SnoodAjyadPage from './pages/SnoodAjyadPage.vue'
 // import StrategiesPage from './pages/StrategiesPage.vue'
 import './styles/main.css'
 
@@ -33,6 +34,11 @@ const router = createRouter({
             path: '/philosophy',
             name: 'philosophy',
             component: PhilosophyPage
+        },
+        {
+            path: '/snood-ajyad',
+            name: 'snood-ajyad',
+            component: SnoodAjyadPage
         },
         {
             path: '/about',
